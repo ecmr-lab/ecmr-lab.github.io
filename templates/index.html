@@ -1,0 +1,61 @@
+{% extends "base.html" %}{% from "_pub.html" import pub %}
+{% block main %}
+<section class="hero">
+  <h1>Catalysts and nanomaterials that put sunlight and waste to work</h1>
+  <p class="lead">We design functional materials for clean hydrogen, CO₂ and nitrate conversion, waste upcycling and solar water purification. <span lang="ko">태양광과 폐자원을 에너지와 유용한 물질로 바꾸는 소재를 연구합니다.</span></p>
+</section>
+<section class="spec" aria-labelledby="sh">
+  <h2 id="sh">How much sunlight can each material use?</h2>
+  <div class="chips" role="group" aria-label="Material">
+  {% for nm, name, ev, text, doi in [
+    (388,'TiO₂','3.2 eV','Only ultraviolet light drives it, so we branch, dope and flame-reduce its nanowires.','10.1021/nl2029392'),
+    (517,'BiVO₄','2.4 eV','A photoanode for splitting water. Crystal orientation decides how well charge escapes.','10.1039/c8ee00125a'),
+    (590,'α-Fe₂O₃','2.1 eV','Rust as a photoanode, textured and porous, producing hydrogen while oxidizing hydrazine.','10.1007/s40820-025-02045-z'),
+    (729,'Sb₂S₃','1.7 eV','Absorbs nearly all visible light. Rapid heating crystallizes the film.','10.1016/j.jechem.2025.04.044'),
+    (1127,'BiCuSO','1.1 eV','Turns light into heat at the water surface for solar desalination.','10.1016/j.desal.2022.115984'),
+    (2000,'Black In₂O₃','broadband','Defects turn a transparent oxide black, making it a photothermal absorber.','10.1016/j.desal.2024.118440')] %}
+    <button type="button" data-x="{{ spec.x(nm)|round(1) }}" data-nm="{{ nm }}" data-ev="{{ ev }}" data-text="{{ text }}" data-doi="{{ doi }}" aria-pressed="{{ 'true' if loop.index==2 else 'false' }}">{{ name }}</button>
+  {% endfor %}
+  </div>
+  <svg viewBox="0 0 1000 255" preserveAspectRatio="none" role="img" aria-label="Solar spectrum from 300 to 2000 nanometres, with the part the selected material absorbs shown in colour">
+    <defs>
+      <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="1000" y1="0" y2="0">
+        {% for nm, c in [(300,'#5b3fa8'),(400,'#5a35c8'),(450,'#2457e6'),(490,'#0fa3c9'),(530,'#25a552'),(570,'#d9c21a'),(600,'#f29a12'),(650,'#e03a1e'),(750,'#a31a1a'),(1100,'#6d1a22'),(2000,'#3a1a20')] %}
+        <stop offset="{{ (spec.x(nm)/1000)|round(4) }}" stop-color="{{ c }}"/>
+        {% endfor %}
+      </linearGradient>
+      <clipPath id="c"><rect id="cut" x="0" y="0" width="{{ spec.x(517)|round(1) }}" height="255"/></clipPath>
+    </defs>
+    <path d="{{ spec.path }}" class="rest"/>
+    <path d="{{ spec.path }}" fill="url(#g)" clip-path="url(#c)"/>
+  </svg>
+  <div class="axis" aria-hidden="true">{% for n in [400,700,1000,1500] %}<span style="left:{{ spec.x(n)/10 }}%">{{ n }} nm</span>{% endfor %}</div>
+  <p class="say" aria-live="polite"><b id="nm">BiVO₄ absorbs up to about 517 nm (2.4 eV).</b> <span id="tx">A photoanode for splitting water. Crystal orientation decides how well charge escapes.</span> <a id="lk" href="https://doi.org/10.1039/c8ee00125a">Read a paper</a></p>
+  <p class="fine">Curve: idealized sunlight (5,778 K blackbody). Band gaps are typical values.</p>
+</section>
+<section class="cols">
+  <div>
+    <h2>Recent papers</h2>
+    <ul class="pubs">{% for e in pubs[:5] %}<li>{{ pub(e) }}</li>{% endfor %}</ul>
+    <p><a href="publications.html">All publications</a></p>
+  </div>
+  <div>
+    <h2>News</h2>
+    <dl class="news">{% for n in news[:6] %}<dt>{{ n.date }}</dt><dd>{{ n.text }}{% if n.image %}<img src="static/photos/{{ n.image }}" alt="" loading="lazy">{% endif %}</dd>{% endfor %}</dl>
+    {% if openings %}
+    <div class="join" id="join"><h2>Join us <span lang="ko">연구원 모집</span></h2>
+    <ul>{% for o in openings %}<li>{{ o }}</li>{% endfor %}</ul>
+    <p>Send your CV to <a href="mailto:{{ p.email }}">{{ p.email }}</a>.</p></div>
+    {% endif %}
+  </div>
+</section>
+<script>
+document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.chips button').forEach(function(o){o.setAttribute('aria-pressed',o===b)});
+  document.getElementById('cut').style.width=b.dataset.x+'px';
+  document.getElementById('nm').textContent=b.textContent+(b.dataset.ev==='broadband'?' absorbs across the solar spectrum.':' absorbs up to about '+b.dataset.nm+' nm ('+b.dataset.ev+').');
+  document.getElementById('tx').textContent=b.dataset.text;
+  document.getElementById('lk').href='https://doi.org/'+b.dataset.doi;
+})});
+</script>
+{% endblock %}

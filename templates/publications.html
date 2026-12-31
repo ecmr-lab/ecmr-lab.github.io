@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% from "_pub.html" import pub %}{% block t %}Publications | {% endblock %}
+{% block main %}<h1>Publications</h1>
+<p class="lead">{{ pubs|length }} papers and chapters since {{ by_year[-1][0] }}. An asterisk marks Prof. Cho as corresponding author, shown for papers from 2022. Citation counts are on <a href="{{ p.scholar }}">Google Scholar</a>.</p>
+<div class="find"><label for="q">Search title, author, journal or year</label><input id="q" type="search" autocomplete="off"><p id="n" role="status"></p></div>
+{% for y, g in by_year %}<section class="year"><h2 id="y{{ y }}">{{ y }}</h2><ul class="pubs">{% for e in g %}<li>{{ pub(e) }}</li>{% endfor %}</ul></section>{% endfor %}
+<script>
+var q=document.getElementById('q'),L=[].map.call(document.querySelectorAll('.year li'),function(l){return[l,l.textContent.toLowerCase().replace(/\s+/g,' ')]});
+q.addEventListener('input',function(){var w=q.value.toLowerCase().trim().split(/\s+/),c=0;
+L.forEach(function(p){var ok=w.every(function(x){return p[1].indexOf(x)>-1});p[0].hidden=!ok;c+=ok});
+document.querySelectorAll('.year').forEach(function(s){s.hidden=!s.querySelector('li:not([hidden])')});
+document.getElementById('n').textContent=q.value.trim()?(c?c+' found':'Nothing matches. Try a shorter word, such as a formula or surname.'):''});
+</script>{% endblock %}

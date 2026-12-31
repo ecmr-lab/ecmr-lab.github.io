@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block t %}CV of {{ p.name }} | {% endblock %}
+{% block main %}{% if has_pdf or has_docx %}<p class="dl">{% if has_pdf %}<a href="In_Sun_Cho_CV.pdf">Download PDF</a>{% endif %}{% if has_docx %}<a href="In_Sun_Cho_CV.docx">Download Word</a>{% endif %}</p>{% endif %}
+<article class="cv">{% include "cv_body.html" %}</article>{% endblock %}

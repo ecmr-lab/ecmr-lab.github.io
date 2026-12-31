@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block t %}People | {% endblock %}
+{% block main %}<h1>People</h1>
+<section class="group"><h2>Principal investigator</h2><ul class="ppl"><li><div><b>{{ p.name }}</b> <span lang="ko">조인선</span><br>{{ p.title }}, {{ p.department }}</div><div>{{ p.education[0][1] }}. Postdoctoral fellow at Stanford University before joining {{ p.university }} in 2014. <a href="cv.html">Full CV</a></div></li></ul></section>
+{% for g in members.current %}<section class="group"><h2>{{ g.group }}</h2><ul class="ppl">
+{% for m in g.people %}<li{% if m.photo %} class="has"{% endif %}>{% if m.photo %}<img src="static/photos/{{ m.photo }}" alt="" loading="lazy">{% endif %}<div><b>{{ m.name }}</b>{% if m.name_ko %} <span lang="ko">{{ m.name_ko }}</span>{% endif %}{% if m.role %}<br>{{ m.role }}{% endif %}{% if m.since %}<br><small>Since {{ m.since }}</small>{% endif %}</div><div>{{ m.topic }}</div></li>{% endfor %}
+</ul></section>{% endfor %}
+<h1 class="second">Alumni</h1>
+{% for g in members.alumni %}<section class="group"><h2>{{ g.group }}</h2><ul class="ppl al">{% for m in g.people %}<li><div><b>{{ m.name }}</b>{% if m.name_ko %} <span lang="ko">{{ m.name_ko }}</span>{% endif %}{% if m.year %} <small>{{ m.year }}</small>{% endif %}</div><div>{{ m.now }}</div></li>{% endfor %}</ul></section>{% endfor %}
+{% endblock %}

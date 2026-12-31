@@ -1,0 +1,42 @@
+# 구성원. photo에는 static/photos 폴더에 올린 사진 파일명을 적습니다. 없으면 비워 두세요.
+current:
+  - group: Research faculty
+    people:
+      - {name: Arumugam Sivanantham, name_ko: 아루무감 시바난담, role: Assistant Professor, topic: "High-entropy alloy electrocatalysts; electrochemical upcycling of CO₂ and water; surface, interface and defect engineering", photo: ""}
+  - group: Postdoctoral researchers
+    people:
+      - {name: Tatachari S. Shridharan, name_ko: 타타짜리 스리드하란, topic: Photothermal materials for interfacial solar desalination, photo: ""}
+      - {name: Sung Won Hwang, name_ko: 황성원, topic: Photoelectrodes for photoelectrochemical upcycling of waste and pollutants, photo: ""}
+  - group: PhD students
+    people:
+      - {name: Jin Sil Kim, name_ko: 김진실, since: 2024.09, topic: Flame synthesis of defect-rich electrocatalysts, photo: ""}
+      - {name: Yifeng Liu, name_ko: 이팽 리우, since: 2025.03, topic: Photoelectrochemical materials and devices, photo: ""}
+      - {name: Luong Tan Nam, name_ko: 남 렁, since: 2025.03, topic: Photoelectrochemical materials and devices, photo: ""}
+      - {name: Jyoti K, name_ko: 조띠, since: 2025.03, topic: Photothermal materials for solar desalination, photo: ""}
+      - {name: Ha Min Lee, name_ko: 이하민, since: 2026.03, topic: "Photoelectrochemical upcycling of waste, CO₂ and pollutants", photo: ""}
+      - {name: Chellapandi Thianeshwar, name_ko: 첼라판디 티아네슈와르, since: 2026.03, topic: Electrochemical upcycling of CO₂ and nitrate, photo: ""}
+      - {name: Mylswamy Dinesh, name_ko: 밀스와미 디네쉬, since: 2026.09, topic: Electrochemical upcycling of CO₂ and nitrate, photo: ""}
+      - {name: Nguyen Khoa Hoang Khang, name_ko: 응우옌 코아 호앙 캉, since: 2026.09, topic: "Photoelectrochemical upcycling of waste, CO₂ and pollutants", photo: ""}
+
+alumni:
+  - group: Postdocs
+    people:
+      - {name: Samadhan Kapse, now: "Postdoctoral fellow, University of Girona, Spain"}
+      - {name: Jansi Rani, now: "Postdoc, Alagappa University, India"}
+  - group: PhD
+    people:
+      - {name: Runfa Tan, now: "Postdoc, Korea University"}
+      - {name: Li Qu, now: "Professor, Henan Institute of Science and Technology, China"}
+      - {name: Sung Won Hwang, now: "Postdoc, Ajou University"}
+      - {name: Tatachari S. Shridharan, now: "Postdoc, Ajou University"}
+  - group: MS
+    people:
+      - {name: Tak Hyun Yoo, name_ko: 유탁현, year: 2024.02, now: "Researcher, GrapheneAll"}
+      - {name: Seo Young Hong, name_ko: 홍서영, year: 2024.02, now: "Analysis researcher, KICET"}
+      - {name: Yoo Jae Jeong, name_ko: 정유재, year: 2023.02, now: "PhD student, University of Colorado"}
+      - {name: Min Je Kang, name_ko: 강민제, year: 2022.09, now: "Researcher, G-philos"}
+      - {name: Dong Hyun Seo, name_ko: 서동현, year: 2022.02, now: "Battery researcher, Glchem"}
+      - {name: Bitna Kim, name_ko: 김빛나, year: 2019.02, now: "Researcher, Samsung Electronics"}
+      - {name: Jin Woon Kim, name_ko: 김진운, year: 2018.02, now: "Researcher, Unitest"}
+      - {name: Gap Kyung Seo, name_ko: 서갑경, year: 2018.02, now: "PhD student, Sungkyunkwan University"}
+      - {name: Ju Young Cho, name_ko: 조주영, year: 2018.02, now: "Researcher, Graphy"}

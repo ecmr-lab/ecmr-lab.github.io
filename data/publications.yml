@@ -1,0 +1,1794 @@
+# 논문 목록. 맨 위가 최신입니다. 매주 자동으로 새 논문을 찾아 추가를 제안합니다.
+# corresponding: true 이면 교수님 이름 뒤에 교신저자 표시(*)가 붙습니다.
+# cv: false 를 추가하면 그 논문은 CV에서 빠집니다.
+
+- title: Resolving Optical Bandgap Discrepancies in Vacancy-Ordered Double Perovskites via Iodine Vacancy Control
+  authors: W. C. Choi, P. D. Hoat, R. K. Gunasekaran, B. Park, Y. Yun, H. Cho, M. G. Kim, S. Park, N. Hyeon, J. H. Lee, J. S. Park, I. S. Cho, S. Lee
+  corresponding: false
+  journal: International Journal of Energy Research
+  volume: '2026'
+  pages: '1399889'
+  year: 2026
+  doi: 10.1155/er/1399889
+
+- title: 'Lattice oxygen unlocked: Descriptor-guided edge doping of NiOOH for selective upcycling of ethylene glycol to formic acid'
+  authors: S. Kapse, A. Sivanantham, S. W. Hwang, Y. Liu, T. N. Luong, R. Tan, S. Kim, I. S. Cho
+  corresponding: true
+  journal: 'Applied Catalysis B: Environment and Energy'
+  volume: '404'
+  pages: '127680'
+  year: 2026
+  doi: 10.1016/j.apcatb.2026.127680
+
+- title: Phonon-photon synergistic CNT/BiCuSO phase-change composites for balanced photothermal conversion and thermoelectric generation
+  authors: M. Mohan, T. S. Shridharan, S. Kosame, M. S. Choudhari, M. J. Josline, V. Manjunath, S. M. Z. Mehdi, I. S. Cho, J. H. Lee, J. Heo, N. Lee, V. Chinnasamy, B. Ahn
+  corresponding: false
+  journal: Applied Thermal Engineering
+  volume: '308'
+  pages: '133556'
+  year: 2026
+  doi: 10.1016/j.applthermaleng.2026.133556
+
+- title: Volatile eutectics to tailor crystallization for perovskite optoelectronics
+  authors: J. J. Yoo, C. J. Dolan, S. Nam, J. Lee, K. M. Kang, B. J. Kang, R. Desai, N. M. Kumar, A. Chakrabarti, D. Kim, J. H. Cho, D. Chung, J. R. Palmer, K. X. Vences, Z. J. D. Deng, Y. Luo, B. Lai, T. Zhou, Z. Cai, M. V. Holt, A. M. Kiss, I. S. Cho, D. H. Kim, J. H. Noh, M. I. Bertoni, A. Mannodi-Kanakkithodi, D. W. deQuilettes, D. P. Fenning, S. S. Shin
+  corresponding: false
+  journal: Science
+  volume: '394'
+  pages: 228–233
+  year: 2026
+  doi: 10.1126/science.aeb4554
+
+- title: Electronically reconstructed WSe2/MoSe2 heterointerfaces in 3D porous rGO microspheres for durable Lithium- and sodium-ion storage
+  authors: H. Y. Choi, J. Y. Kim, Y. H. Kim, S. B. Lee, D. H. Kim, A. Sivanantham, I. S. Cho, Y. C. Kang, J. S. Park
+  corresponding: true
+  journal: Chemical Engineering Journal
+  volume: '549'
+  pages: '182485'
+  year: 2026
+  doi: 10.1016/j.cej.2026.182485
+
+- title: Synergistic multiscale structural engineering of hollow carbon spheres and 3D folded architectures for interfacial solar steam generation
+  authors: J. K, D. Moon, J. Kim, H. Lee, Y. Jung, H. S. Han, T. S. Shridharan, J. S. Park, I. S. Cho
+  corresponding: true
+  journal: Chemical Engineering Journal
+  volume: '546'
+  pages: '180489'
+  year: 2026
+  doi: 10.1016/j.cej.2026.180489
+
+- title: Acid Ratio-Engineered Carbon Fiber for Enhanced Interfacial Adhesion and Electrochemical Response of Ni-Coated CoVSe Electrodes for Wearable Supercapacitor Applications
+  authors: E. G. Shankar, J. Hong, I. Saravanan, C. Lee, J. Joo, I. S. Cho, S. C. Jun
+  corresponding: false
+  journal: Advanced Fiber Materials
+  volume: '8'
+  pages: 2409–2425
+  year: 2026
+  doi: 10.1007/s42765-026-00743-w
+
+- title: Compositionally tunable amorphous Cu–Ni–S quantum dots via cation exchange for efficient oxygen evolution reaction
+  authors: H. Kwon, R. Tan, A. Sivanantham, K. Kang, I. S. Cho, S. W. Kim
+  corresponding: true
+  journal: Journal of Alloys and Compounds
+  volume: '1075'
+  pages: '189225'
+  year: 2026
+  doi: 10.1016/j.jallcom.2026.189225
+
+- title: Defect-Anchored Carbon Nanotubes With Tailored Electronic Structure as a Single Platform for Thermal Energy Storage, Li-Ion Battery Anodes, and Thermoelectric Conversion
+  authors: S. M. Z. Mehdi, M. Faizan, M. Mohan, T. S. Shridharan, A. Awasthi, G. Youn, I. S. Cho, K. W. Nam, N. Lee, B. Ahn
+  corresponding: false
+  journal: International Journal of Energy Research
+  volume: '2026'
+  pages: '8883932'
+  year: 2026
+  doi: 10.1155/er/8883932
+
+- title: Self-Hollowing Synthesis of Hollow Nanosphere-Stacked CuO Electrodes for Enhanced Photoelectrochemical and Electrochemical Applications
+  authors: R. Tan, T. N. Luong, C. H. Jeon, H. M. Lee, Y. Jung, H. S. Han, I. S. Cho
+  corresponding: true
+  journal: EcoMat
+  volume: '8'
+  pages: e70069
+  year: 2026
+  doi: 10.1002/eom2.70069
+
+- title: Synergistic mechanochemical surface reconstruction of perovskite layer for efficient and stable carbon-electrode perovskite devices
+  authors: S. J. Sung, Y. Jung, S. Nam, S. Kang, J. J. Chung, G. Seo, J. J. Yoo, Y. J. Jeong, S. Gao, I. S. Cho, N. J. Jeon, S. S. Shin
+  corresponding: true
+  journal: Chemical Engineering Journal
+  volume: '536'
+  pages: '175988'
+  year: 2026
+  doi: 10.1016/j.cej.2026.175988
+
+- title: Defect-rich CuO/SnO2 hybrid nanowires with tailored heterointerfaces for selective electrochemical CO2 reduction
+  authors: A. Sivanantham, S. Kapse, S. W. Hwang, D. U. Lee, Y. Jung, H. S. Han, S. B. Kim, H. Y. Jang, T. F. Jaramillo, G. S. Han, I. S. Cho
+  corresponding: true
+  journal: 'Applied Catalysis B: Environment and Energy'
+  volume: '392'
+  pages: '126735'
+  year: 2026
+  doi: 10.1016/j.apcatb.2026.126735
+
+- title: Textured and Hierarchically Porous Hematite Photoanode for Efficient Hydrogen Production via Photoelectrochemical Hydrazine Oxidation
+  authors: R. Tan, Y. J. Jeong, H. S. Han, S. Kapse, S. S. Shin, X. Zheng, I. S. Cho
+  corresponding: true
+  journal: Nano-Micro Letters
+  volume: '18'
+  pages: '201'
+  year: 2026
+  doi: 10.1007/s40820-025-02045-z
+
+- title: Flame-constructed spinel Fe-Ni-O nanoparticles-on-nanosheet superstructures for scalable and durable hydrogen production
+  authors: J. S. Kim, S. W. Hwang, Y. J. Jeong, R. Tan, H. M. Lee, A. Sivanantham, I. S. Cho
+  corresponding: true
+  journal: Chemical Engineering Journal
+  volume: '527'
+  pages: '171681'
+  year: 2026
+  doi: 10.1016/j.cej.2025.171681
+
+- title: BiVO4–Bi–V2O3 ternary composite crafted in situ via self-decomposition synthesis for high-performance solar-driven steam generation and wastewater remediation
+  authors: T. S. Shridharan, R. Tan, J. K, J. Lee, J. S. Bae, I. S. Cho
+  corresponding: true
+  journal: Journal of Water Process Engineering
+  volume: '79'
+  pages: '109062'
+  year: 2025
+  doi: 10.1016/j.jwpe.2025.109062
+
+- title: Explainable AI-based evaluation of factors affecting heavy metal removal by microalgae-based adsorbents
+  authors: G. R. Choi, H. Yang, J. H. Lee, T. Runfa, I. S. Cho, S. J. Park, C. G. Lee, J. K. Kang
+  corresponding: false
+  journal: Journal of Applied Phycology
+  volume: '37'
+  pages: 3785–3798
+  year: 2025
+  doi: 10.1007/s10811-025-03626-6
+
+- title: Boosting nitrate-to-ammonia electrosynthesis <i>via</i> hierarchically branched TiO<sub>2</sub> nanorods
+  authors: Y. J. Jeong, R. Tan, T. H. You, L. Qu, S. K. Kim, I. S. Cho
+  corresponding: true
+  journal: Journal of Materials Chemistry A
+  volume: '13'
+  pages: 28295–28304
+  year: 2025
+  doi: 10.1039/d5ta03906a
+
+- title: Advancing Dual-Functional Phase Change Material With Copper Oxide-Coated Carbon Nanofibers for Photothermal Energy Harvesting and Thermal Management in Electronic Devices
+  authors: M. Mohan, R. Ramasamy, M. J. Josline, T. S. Shridharan, A. Awasthi, S. K. Dewangan, H. Lee, E. Song, J. H. Lee, I. S. Cho, K. Lee, B. Ahn
+  corresponding: false
+  journal: International Journal of Energy Research
+  volume: '2025'
+  pages: '9983214'
+  year: 2025
+  doi: 10.1155/er/9983214
+
+- title: Solution Synthesis of Defect-Minimized and Visible-Light-Active Tin Tungstate (α-SnWO<sub>4</sub>) Nanosheets for Enhanced Photocatalytic and Photoelectrochemical Activities
+  authors: S. W. Hwang, J. S. Park, I. S. Cho
+  corresponding: true
+  journal: Crystal Growth & Design
+  volume: '25'
+  pages: 4916–4923
+  year: 2025
+  doi: 10.1021/acs.cgd.5c00412
+
+- title: Visible light-driven selective redirection of phenolic carbon in heterogeneous Fenton-like reaction
+  authors: Y. J. Lee, P. Govindaraj, Y. J. Jeong, R. Tan, I. S. Cho, S. J. Park, H. Kim, C. G. Lee, P. J. J. Alvarez
+  corresponding: false
+  journal: Water Research
+  volume: '284'
+  pages: '124024'
+  year: 2025
+  doi: 10.1016/j.watres.2025.124024
+
+- title: Efficient and luminescent perovskite solar cells using defect-suppressed SnO2 via excess ligand strategy
+  authors: G. Seo, J. J. Yoo, S. Nam, D. S. Lee, S. Gao, B. K. Kim, S. J. Sung, B. J. Kang, D. W. deQuilettes, J. Park, J. S. Park, I. S. Cho, F. Rotermund, S. I. Seok, S. S. Shin
+  corresponding: false
+  journal: Nature Energy
+  volume: '10'
+  pages: 774–784
+  year: 2025
+  doi: 10.1038/s41560-025-01781-1
+
+- title: Interfacial engineering and rapid thermal crystallization of Sb2S3 photoanodes for enhanced photoelectrochemical performances
+  authors: R. Tan, S. Y. Hong, Y. J. Jeong, S. S. Shin, I. S. Cho
+  corresponding: true
+  journal: Journal of Energy Chemistry
+  volume: '108'
+  pages: 417–426
+  year: 2025
+  doi: 10.1016/j.jechem.2025.04.044
+
+- title: Direct solution-based growth of nanostructured BiVO4 with multi-facets exposure and enhanced light absorption
+  authors: Y. J. Jeong, I. S. Cho
+  corresponding: true
+  journal: Alexandria Engineering Journal
+  volume: '123'
+  pages: 188–196
+  year: 2025
+  doi: 10.1016/j.aej.2025.03.053
+
+- title: Texture development and surface reconstruction of BiVO<sub>4</sub> photoanode via one-pot hydrothermal reaction for enhanced photoelectrochemical water splitting
+  authors: S. W. Hwang, Y. J. Jeong, R. Tan, I. Saravanan, H. S. Han, D. H. Kim, I. S. Cho
+  corresponding: true
+  journal: Journal of Advanced Ceramics
+  volume: '14'
+  pages: '9221043'
+  year: 2025
+  doi: 10.26599/jac.2025.9221043
+
+- title: 'Reply to the ‘Comment on “Boosting the solar water oxidation performance of a BiVO<sub>4</sub> photoanode by crystallographic orientation control”’ by C. Lu and X. Wang, <i>Energy Environ. Sci.</i> , 2025, 18, DOI: 10.1039/D4EE02619E'
+  authors: H. S. Han, I. S. Cho, X. Zheng
+  corresponding: true
+  journal: Energy & Environmental Science
+  volume: '18'
+  pages: 2003–2007
+  year: 2025
+  doi: 10.1039/d4ee04959d
+
+- title: Effect of thickness and halide composition on the resistive switching and photonic synapse properties of methylammonium lead bromide thin films
+  authors: W. C. Choi, Y. Yun, S. Lee, Y. Kang, H. S. Jung, I. S. Cho, S. Lee
+  corresponding: true
+  journal: Journal of Alloys and Compounds
+  volume: '1014'
+  pages: '178787'
+  year: 2025
+  doi: 10.1016/j.jallcom.2025.178787
+
+- title: 'Defect-engineered black indium oxide: A high-performance photothermal material for solar-driven water purification'
+  authors: R. Tan, T. S. Shridharan, J. H. Lee, M. J. Josline, J. Y. Lee, J. S. Bae, A. Sivanantham, Y. J. Jeong, J. H. Lee, S. Lee, I. S. Cho
+  corresponding: true
+  journal: Desalination
+  volume: '599'
+  pages: '118440'
+  year: 2025
+  doi: 10.1016/j.desal.2024.118440
+
+- title: Simple synthesis of K/P co-doped graphitic carbon nitride to enhance photocatalytic performance under simulated solar irradiation
+  authors: J. M. Lee, Y. J. Lee, J. H. Lee, R. Tan, J. S. Kim, I. S. Cho, S. J. Park, C. G. Lee
+  corresponding: false
+  journal: Environmental Research
+  volume: '264'
+  pages: '120314'
+  year: 2025
+  doi: 10.1016/j.envres.2024.120314
+
+- title: Rapid Surface Reconstruction of In<sub>2</sub>S<sub>3</sub> Photoanode via Flame Treatment for Enhanced Photoelectrochemical Performance
+  authors: Y. J. Jeong, R. Tan, S. Nam, J. H. Lee, S. K. Kim, T. G. Lee, S. S. Shin, X. Zheng, I. S. Cho
+  corresponding: true
+  journal: Advanced Materials
+  volume: '37'
+  pages: '2403164'
+  year: 2025
+  doi: 10.1002/adma.202403164
+
+- title: 'UV photoreduction-driven heterogeneous fenton-like process: Long-term reactivation of fenton sludge-derived biochar and enhanced acetaminophen degradation'
+  authors: H. Yang, S. H. Jung, J. H. Lee, I. S. Cho, S. J. Park, C. G. Lee
+  corresponding: false
+  journal: Journal of Water Process Engineering
+  volume: '68'
+  pages: '106411'
+  year: 2024
+  doi: 10.1016/j.jwpe.2024.106411
+
+- title: Solution-flame hybrid synthesis of defect-enriched mesoporous CuO<sub>x</sub> nanowires for enhanced electrochemical nitrate-to-ammonia production
+  authors: L. Qu, S. Kim, R. Tan, A. Sivanantham, S. Kim, Y. J. Jeong, M. C. Kim, S. S. Shin, U. Sim, I. S. Cho
+  corresponding: true
+  journal: Journal of Energy Chemistry
+  volume: '99'
+  pages: 475–483
+  year: 2024
+  doi: 10.1016/j.jechem.2024.07.057
+
+- title: High-entropy materials as electrocatalysts for energy-related applications
+  authors: A. Sivanantham, T. Santhanagopalan Shridharan, R. Tan, I. S. Cho
+  corresponding: false
+  journal: High-Entropy Alloys
+  volume: ''
+  pages: 221–254
+  year: 2024
+  doi: 10.1016/b978-0-443-22142-2.00010-7
+
+- title: 'Enhancing acetaminophen removal through persulfate activation with ZnCl2-SPI biochar: A study on reactive oxygen species contribution according to acetaminophen concentration'
+  authors: H. Yang, G. R. Choi, Y. Jae Jeong, I. S. Cho, S. J. Park, C. G. Lee
+  corresponding: false
+  journal: Chemical Engineering Journal
+  volume: '496'
+  pages: '154065'
+  year: 2024
+  doi: 10.1016/j.cej.2024.154065
+
+- title: Cobalt(VI)-oxo species-mediated selective oxidation of electron-rich organic contaminants by Co-loaded hydroxylated g-C3N4 with high resistance to an inhibitory effect of background constituents
+  authors: Y. J. Lee, C. Y. Son, Y. J. Jeong, I. S. Cho, S. J. Park, C. G. Lee
+  corresponding: false
+  journal: Applied Surface Science
+  volume: '669'
+  pages: '160545'
+  year: 2024
+  doi: 10.1016/j.apsusc.2024.160545
+
+- title: Solution-processed nanoporous and faceted CuO electrocatalyst for enhanced solar-to-hydrogen and nitrate-to-ammonia production
+  authors: R. Tan, M. J. Kang, L. Qu, S. W. Hwang, S. Y. Hong, Y. J. Jeong, H. S. Han, D. H. Kim, S. Lee, I. S. Cho
+  corresponding: false
+  journal: Journal of Water Process Engineering
+  volume: '61'
+  pages: '105322'
+  year: 2024
+  doi: 10.1016/j.jwpe.2024.105322
+
+- title: Mechanochemical activation of silicon photothermal material for efficient interfacial solar desalination and wastewater purification
+  authors: T. S. Shridharan, A. Sivanantham, J. H. Lee, S. Y. Hong, Y. J. Jeong, S. S. Shin, I. S. Cho
+  corresponding: true
+  journal: Chemical Engineering Journal
+  volume: '486'
+  pages: '150247'
+  year: 2024
+  doi: 10.1016/j.cej.2024.150247
+
+- title: Graphitic-carbon-nitride-hydrophilicity-dependent photocatalytic degradation of antibiotics with different log Kow
+  authors: J. M. Lee, Y. J. Lee, Y. J. Jeong, I. S. Cho, E. H. Jho, S. J. Park, C. G. Lee
+  corresponding: false
+  journal: Chemosphere
+  volume: '352'
+  pages: '141511'
+  year: 2024
+  doi: 10.1016/j.chemosphere.2024.141511
+
+- title: 'Unique photothermal material: Copper phosphate (Cu3P2O8) with broadband visible-to-near-infrared absorption properties for efficient solar steam generation'
+  authors: T. S. Shridharan, J. H. Lee, R. Tan, A. Sivanantham, H. S. Han, H. S. Jung, I. S. Cho
+  corresponding: true
+  journal: Desalination
+  volume: '579'
+  pages: '117464'
+  year: 2024
+  doi: 10.1016/j.desal.2024.117464
+
+- title: Cost-effective synthesis of copper sulfide nanoparticles and flexible films for photocatalytic and antibiotic applications
+  authors: J. Jung, H. J. Jeon, S. W. Yang, M. G. Choi, D. Vidyasagar, J. H. Kim, R. B. Shim, Y. Yun, S. Han, I. S. Cho, J. E. Han, S. Lee
+  corresponding: true
+  journal: Journal of Materials Research and Technology
+  volume: '28'
+  pages: 1875–1882
+  year: 2024
+  doi: 10.1016/j.jmrt.2023.12.100
+
+- title: Fabrication of self-rolled Ni catalyst using water-soluble ceramics for NaBH4 dehydrogenation
+  authors: H. Shin, S. Y. Park, D. D. Megersa, J. K. Bae, I. S. Cho, H. K. Yu
+  corresponding: false
+  journal: International Journal of Hydrogen Energy
+  volume: '51'
+  pages: 1028–1037
+  year: 2024
+  doi: 10.1016/j.ijhydene.2023.07.142
+
+- title: The inhibitory mechanism of humic acids on photocatalytic generation of reactive oxygen species by TiO2 depends on the crystalline phase
+  authors: Y. J. Lee, Y. Jae Jeong, I. S. Cho, C. G. Lee, S. J. Park, P. J. J. Alvarez
+  corresponding: false
+  journal: Chemical Engineering Journal
+  volume: '476'
+  pages: '146785'
+  year: 2023
+  doi: 10.1016/j.cej.2023.146785
+
+- title: One-step synthesis of Bi2O2Se microstructures for trace oxygen gas sensor application
+  authors: J. K. Bae, H. H. Cho, H. Shin, Y. Kim, H. Ko, S. J. Lee, D. D. Megersa, G. T. Gudena, S. Chae, I. S. Cho, H. K. Yu
+  corresponding: false
+  journal: 'Sensors and Actuators B: Chemical'
+  volume: '394'
+  pages: '134398'
+  year: 2023
+  doi: 10.1016/j.snb.2023.134398
+
+- title: Recent advances in surface regulation and engineering strategies of photoelectrodes toward enhanced photoelectrochemical water splitting
+  authors: R. Tan, A. Sivanantham, B. Jansi Rani, Y. J. Jeong, I. S. Cho
+  corresponding: true
+  journal: Coordination Chemistry Reviews
+  volume: '494'
+  pages: '215362'
+  year: 2023
+  doi: 10.1016/j.ccr.2023.215362
+
+- title: Enhanced ultra high frequency EMI shielding with controlled ITO nano-branch width <i>via</i> different tin material types
+  authors: Y. Kim, N. Kim, S. H. Lee, S. K. Hyeong, J. H. Lee, J. Lee, J. S. Bae, I. S. Cho, J. Y. Choi, S. Y. Kim, H. K. Yu
+  corresponding: false
+  journal: Nanoscale
+  volume: '15'
+  pages: 13635–13644
+  year: 2023
+  doi: 10.1039/d3nr03153e
+
+- title: Role of cations in the photovoltaic performance optimization of ternary stannates, MSnO3 (M = Ca, Sr, and Ba) and N2SnO4 (N = Ca, Sr, Ba, and Zn)
+  authors: D. H. Kim, L. Qu, D. W. Kim, S. B. Kang, J. S. Park, I. S. Cho
+  corresponding: true
+  journal: Ceramics International
+  volume: '49'
+  pages: 32015–32023
+  year: 2023
+  doi: 10.1016/j.ceramint.2023.07.167
+
+- title: Nanostructured Spinel Manganates and Their Composites for Electrochemical Energy Conversion and Storage
+  authors: B. J. Rani, A. Sivanantham, I. S. Cho
+  corresponding: true
+  journal: Advanced Functional Materials
+  volume: '33'
+  pages: '2303002'
+  year: 2023
+  doi: 10.1002/adfm.202303002
+
+- title: Composition, additive, and process engineering of halide perovskite green photodetector for enhanced responsivity and detectivity
+  authors: B. Jo, I. S. Cho, K. M. Kim, C. H. Sohn, J. Kim, J. Kang, G. S. Han, H. S. Jung
+  corresponding: false
+  journal: Journal of Alloys and Compounds
+  volume: '961'
+  pages: '170869'
+  year: 2023
+  doi: 10.1016/j.jallcom.2023.170869
+
+- title: Enhancement of photocatalytic Cr(VI) reduction using mandarin peel extract as natural sacrificing agent
+  authors: Y. J. Lee, C. Y. Son, C. G. Lee, Y. Jae Jeong, I. S. Cho, S. J. Park, J. Lee
+  corresponding: false
+  journal: Alexandria Engineering Journal
+  volume: '75'
+  pages: 151–163
+  year: 2023
+  doi: 10.1016/j.aej.2023.05.057
+
+- title: Defect-enriched red phosphorus nanosheets as efficient and stable photothermal absorber material for interfacial solar desalination
+  authors: T. S. Shridharan, A. Sivanantham, R. Tan, S. Y. Hong, D. H. Kim, I. S. Cho
+  corresponding: true
+  journal: Desalination
+  volume: '561'
+  pages: '116700'
+  year: 2023
+  doi: 10.1016/j.desal.2023.116700
+
+- title: Complementary Functions of Vanadium in Boosting Electrocatalytic Activity of CuCoNiFeMn High-Entropy Alloy for Water Splitting
+  authors: A. Sivanantham, H. Lee, S. W. Hwang, H. U. Lee, S. B. Cho, B. Ahn, I. S. Cho
+  corresponding: true
+  journal: Advanced Functional Materials
+  volume: '33'
+  pages: '2301153'
+  year: 2023
+  doi: 10.1002/adfm.202301153
+
+- title: CO2-mediated thermocatalytic monomer recovery from decomposable drinking straw waste over a tricalcium phosphate catalyst
+  authors: S. Lee, T. H. You, I. S. Cho, J. Lee
+  corresponding: true
+  journal: Chemical Engineering Journal
+  volume: '466'
+  pages: '143297'
+  year: 2023
+  doi: 10.1016/j.cej.2023.143297
+
+- title: Facile synthesis of N vacancy g-C3N4 using Mg-induced defect on the amine groups for enhanced photocatalytic •OH generation
+  authors: Y. J. Lee, Y. J. Jeong, I. S. Cho, S. J. Park, C. G. Lee, P. J. J. Alvarez
+  corresponding: false
+  journal: Journal of Hazardous Materials
+  volume: '449'
+  pages: '131046'
+  year: 2023
+  doi: 10.1016/j.jhazmat.2023.131046
+
+- title: Defect-rich spinel ferrites with improved charge collection properties for efficient solar water splitting
+  authors: R. Tan, Y. J. Jeong, Q. Li, M. Kang, I. S. Cho
+  corresponding: true
+  journal: Journal of Advanced Ceramics
+  volume: '12'
+  pages: 612–624
+  year: 2023
+  doi: 10.26599/jac.2023.9220709
+
+- title: Inverse opal-structured all-in-one water purification filter designed for the effective removal of multi-pollutants
+  authors: H. J. Kim, G. S. Han, J. Kim, Y. J. Kim, J. H. Choi, J. M. Lee, G. W. Yoon, H. Lee, I. S. Cho, J. Lee, H. S. Jung
+  corresponding: true
+  journal: Journal of Water Process Engineering
+  volume: '52'
+  pages: '103496'
+  year: 2023
+  doi: 10.1016/j.jwpe.2023.103496
+
+- title: Sulphur Assisted Nitrogen-Rich CNF for Improving Electronic Interactions in Co-NiO Heterostructures Toward Accelerated Overall Water Splitting
+  authors: S. Surendran, S. C. Jesudass, G. Janani, J. Y. Kim, Y. Lim, J. Park, M. K. Han, I. S. Cho, U. Sim
+  corresponding: true
+  journal: Advanced Materials Technologies
+  volume: '8'
+  pages: '2200572'
+  year: 2023
+  doi: 10.1002/admt.202200572
+
+- title: 'Crystal Reconstruction of Mo:BiVO<sub>4</sub>: Improved Charge Transport for Efficient Solar Water Splitting'
+  authors: Y. J. Jeong, D. H. Seo, J. H. Baek, M. J. Kang, B. N. Kim, S. K. Kim, X. Zheng, I. S. Cho
+  corresponding: true
+  journal: Advanced Functional Materials
+  volume: '32'
+  pages: '2208196'
+  year: 2022
+  doi: 10.1002/adfm.202208196
+
+- title: Faceted and defect-rich CuMn<sub>2</sub>O<sub>4</sub> nanoparticles for efficient electrochemical water splitting
+  authors: B. J. Rani, A. Sivanantham, T. S. Shridharan, T. Runfa, I. S. Cho
+  corresponding: true
+  journal: Journal of Materials Chemistry A
+  volume: '10'
+  pages: 17710–17720
+  year: 2022
+  doi: 10.1039/d2ta03205h
+
+- title: All-solution-processed BiVO4/SnO2 nanorods-axial-heterostructure with improved charge collection properties for solar water-splitting
+  authors: Y. J. Jeong, S. Y. Hong, I. S. Cho
+  corresponding: true
+  journal: Ceramics International
+  volume: '48'
+  pages: 33101–33107
+  year: 2022
+  doi: 10.1016/j.ceramint.2022.07.244
+
+- title: Layered bismuth copper oxychalcogenides as advanced photothermal materials for efficient interfacial solar desalination
+  authors: T. S. Shridharan, M. J. Kang, A. Sivanantham, S. Kim, I. S. Cho
+  corresponding: true
+  journal: Desalination
+  volume: '540'
+  pages: '115984'
+  year: 2022
+  doi: 10.1016/j.desal.2022.115984
+
+- title: Using a CeO2 quantum dot hole extraction-layer for enhanced solar water splitting activity of BiVO4 photoanodes
+  authors: D. H. Seo, S. Y. Hong, T. H. You, A. Sivanantham, I. S. Cho
+  corresponding: true
+  journal: Chemical Engineering Journal
+  volume: '450'
+  pages: '137917'
+  year: 2022
+  doi: 10.1016/j.cej.2022.137917
+
+- title: In situ formation of Imidazole-Based 2D interlayer for efficient perovskite solar cells and modules
+  authors: J. Y. Kim, G. S. Han, J. M. Lee, S. Mun, O. Y. Gong, C. Sohn, G. Park, I. S. Cho, Y. Kim, D. H. Kim, H. S. Jung
+  corresponding: false
+  journal: International Journal of Energy Research
+  volume: '46'
+  pages: 15419–15427
+  year: 2022
+  doi: 10.1002/er.8243
+
+- title: Effects of cobalt oxide catalyst on pyrolysis of polyester fiber
+  authors: C. Park, N. Lee, I. S. Cho, B. Ahn, H. K. Yu, J. Lee
+  corresponding: false
+  journal: Korean Journal of Chemical Engineering
+  volume: '39'
+  pages: 3343–3349
+  year: 2022
+  doi: 10.1007/s11814-022-1127-y
+
+- title: Sintering behavior and dielectric properties of A3(PO4)2 compounds (A = Ca, Sr, Ba, Mg, Zn, Ni, Cu)
+  authors: I. S. Cho
+  corresponding: false
+  journal: Materials Science in Semiconductor Processing
+  volume: '148'
+  pages: '106793'
+  year: 2022
+  doi: 10.1016/j.mssp.2022.106793
+
+- title: High-performing laminated perovskite solar cells by surface engineering of perovskite films
+  authors: O. Y. Gong, M. K. Seo, J. H. Choi, S. Y. Kim, D. H. Kim, I. S. Cho, N. G. Park, G. S. Han, H. S. Jung
+  corresponding: false
+  journal: Applied Surface Science
+  volume: '591'
+  pages: '153148'
+  year: 2022
+  doi: 10.1016/j.apsusc.2022.153148
+
+- title: Point-defect engineering of nanoporous CuBi2O4 photocathode via rapid thermal processing for enhanced photoelectrochemical activity
+  authors: L. Qu, R. Tan, A. Sivanantham, M. J. Kang, Y. J. Jeong, D. H. Seo, S. Kim, I. S. Cho
+  corresponding: true
+  journal: Journal of Energy Chemistry
+  volume: '71'
+  pages: 201–209
+  year: 2022
+  doi: 10.1016/j.jechem.2022.03.013
+
+- title: Dual textured BiVO4/Sb:SnO2 heterostructure for enhanced photoelectrochemical Water-splitting
+  authors: Y. J. Jeong, S. W. Hwang, S. Chaikasetsin, H. S. Han, I. S. Cho
+  corresponding: true
+  journal: Chemical Engineering Journal
+  volume: '435'
+  pages: '135183'
+  year: 2022
+  doi: 10.1016/j.cej.2022.135183
+
+- title: Sharp-edged nanoflakes array of CuO with enhanced optical and charge transport properties for Bias-Free tandem solar Water-splitting
+  authors: S. W. Hwang, G. S. Han, J. Y. Cho, D. U. Lee, H. S. Han, I. S. Cho
+  corresponding: true
+  journal: Applied Surface Science
+  volume: '585'
+  pages: '152632'
+  year: 2022
+  doi: 10.1016/j.apsusc.2022.152632
+
+- title: Structural, optical, and electrical properties of tin iodide-based vacancy-ordered-double perovskites synthesized via mechanochemical reaction
+  authors: H. Cho, Y. Yun, W. C. Choi, I. S. Cho, S. Lee
+  corresponding: true
+  journal: Ceramics International
+  volume: '48'
+  pages: 3368–3373
+  year: 2022
+  doi: 10.1016/j.ceramint.2021.10.112
+
+- title: Photophysical, optical, and photocatalytic hydrogen production properties of layered-type BaNb<sub>2-x</sub>Ta<sub>x</sub>P<sub>2</sub>O<sub>11</sub> (x = 0, 0.5, 1.0, 1.5, and 2.0) compounds
+  authors: M. J. Kang, G. S. Han, I. S. Cho
+  corresponding: true
+  journal: Journal of Materials Science & Technology
+  volume: '98'
+  pages: 26–32
+  year: 2022
+  doi: 10.1016/j.jmst.2021.04.047
+
+- title: Preparation, electrical and electrochemical characterizations of CuCoNiFeMn high-entropy-alloy for overall water splitting at neutral-pH
+  authors: A. Sivanantham, H. Lee, S. W. Hwang, B. Ahn, I. S. Cho
+  corresponding: false
+  journal: Journal of Materials Chemistry A
+  volume: '9'
+  pages: 16841–16851
+  year: 2021
+  doi: 10.1039/d1ta02621f
+
+- title: Solution synthesis and activation of spinel CuAl2O4 film for solar water-splitting
+  authors: R. Tan, S. W. Hwang, A. Sivanantham, I. S. Cho
+  corresponding: false
+  journal: Journal of Catalysis
+  volume: '400'
+  pages: 218–227
+  year: 2021
+  doi: 10.1016/j.jcat.2021.06.004
+
+- title: Thermal Evaporation Synthesis of Vertically Aligned Zn2SnO4/ZnO Radial Heterostructured Nanowires Array
+  authors: G. Han, M. Kang, Y. Jeong, S. Lee, I. S. Cho
+  corresponding: false
+  journal: Nanomaterials
+  volume: '11'
+  pages: '1500'
+  year: 2021
+  doi: 10.3390/nano11061500
+
+- title: High-performance bulky crystalline copper bismuthate photocathode for enhanced solar water splitting
+  authors: G. Seo, B. Kim, S. W. Hwang, S. S. Shin, I. S. Cho
+  corresponding: false
+  journal: Nano Energy
+  volume: '80'
+  pages: '105568'
+  year: 2021
+  doi: 10.1016/j.nanoen.2020.105568
+
+- title: Facile fabrication of nanotubular heterostructure for enhanced photoelectrochemical performance
+  authors: H. S. Han, W. Park, A. Sivanantham, S. W. Hwang, S. Surendran, U. Sim, I. S. Cho
+  corresponding: false
+  journal: Ceramics International
+  volume: '47'
+  pages: 3972–3977
+  year: 2021
+  doi: 10.1016/j.ceramint.2020.09.261
+
+- title: 'Enhancing Solar Water Splitting of Textured BiVO<sub>4</sub> by Dual Effect of a Plasmonic Silver Nanoshell: Plasmon-Induced Light Absorption and Enhanced Hole Transport'
+  authors: S. Caliskan, J. K. Kim, G. S. Han, F. Qin, I. S. Cho, H. S. Han, J. K. Lee
+  corresponding: false
+  journal: ACS Applied Energy Materials
+  volume: '3'
+  pages: 11886–11892
+  year: 2020
+  doi: 10.1021/acsaem.0c02001
+
+- title: (020)-Textured tungsten trioxide nanostructure with enhanced photoelectrochemical activity
+  authors: H. S. Han, W. Park, S. W. Hwang, H. Kim, Y. Sim, S. Surendran, U. Sim, I. S. Cho
+  corresponding: false
+  journal: Journal of Catalysis
+  volume: '389'
+  pages: 328–336
+  year: 2020
+  doi: 10.1016/j.jcat.2020.06.012
+
+- title: Bismuth vanadate photoanode synthesized by electron-beam evaporation of a single precursor source for enhanced solar water-splitting
+  authors: S. W. Hwang, D. H. Seo, J. U. Kim, D. K. Lee, K. S. Choi, C. Jeon, H. K. Yu, I. S. Cho
+  corresponding: false
+  journal: Applied Surface Science
+  volume: '528'
+  pages: '146906'
+  year: 2020
+  doi: 10.1016/j.apsusc.2020.146906
+
+- title: Copper phosphate compounds with visible-to-near-infrared-active photo-fenton-like photocatalytic properties
+  authors: G. S. Han, I. S. Cho
+  corresponding: false
+  journal: Journal of the American Ceramic Society
+  volume: '103'
+  pages: 5120–5128
+  year: 2020
+  doi: 10.1111/jace.17219
+
+- title: Optical Properties, Electronic Structures, and Photocatalytic Performances of Bandgap-Tailored SrBi2Nb2−xVxO9 Compounds
+  authors: S. W. Hwang, T. H. Noh, I. S. Cho
+  corresponding: false
+  journal: Catalysts
+  volume: '9'
+  pages: '393'
+  year: 2019
+  doi: 10.3390/catal9050393
+
+- title: A Zn:BiVO<sub>4</sub>/Mo:BiVO<sub>4</sub> homojunction as an efficient photoanode for photoelectrochemical water splitting
+  authors: J. M. Lee, J. H. Baek, T. M. Gill, X. Shi, S. Lee, I. S. Cho, H. S. Jung, X. Zheng
+  corresponding: false
+  journal: Journal of Materials Chemistry A
+  volume: '7'
+  pages: 9019–9024
+  year: 2019
+  doi: 10.1039/c9ta00205g
+
+- title: Energy-level engineering of the electron transporting layer for improving open-circuit voltage in dye and perovskite-based solar cells
+  authors: S. S. Shin, J. H. Suk, B. J. Kang, W. Yin, S. J. Lee, J. H. Noh, T. K. Ahn, F. Rotermund, I. S. Cho, S. I. Seok
+  corresponding: false
+  journal: Energy & Environmental Science
+  volume: '12'
+  pages: 958–964
+  year: 2019
+  doi: 10.1039/c8ee03672a
+
+- title: Rapid Flame-Annealed CuFe<sub>2</sub>O<sub>4</sub> as Efficient Photocathode for Photoelectrochemical Hydrogen Production
+  authors: S. Park, J. H. Baek, L. Zhang, J. M. Lee, K. H. Stone, I. S. Cho, J. Guo, H. S. Jung, X. Zheng
+  corresponding: false
+  journal: ACS Sustainable Chemistry & Engineering
+  volume: '7'
+  pages: 5867–5874
+  year: 2019
+  doi: 10.1021/acssuschemeng.8b05824
+
+- title: Solution-processed TiO2/BiVO4/SnO2 triple-layer photoanode with enhanced photoelectrochemical performance
+  authors: S. W. Hwang, J. U. Kim, J. H. Baek, S. S. Kalanur, H. S. Jung, H. Seo, I. S. Cho
+  corresponding: false
+  journal: Journal of Alloys and Compounds
+  volume: '785'
+  pages: 1245–1252
+  year: 2019
+  doi: 10.1016/j.jallcom.2019.01.251
+
+- title: 'Niobium incorporated WO3 nanotriangles: Band edge insights and improved photoelectrochemical water splitting activity'
+  authors: S. S. Kalanur, I. H. Yoo, I. S. Cho, H. Seo
+  corresponding: false
+  journal: Ceramics International
+  volume: '45'
+  pages: 8157–8165
+  year: 2019
+  doi: 10.1016/j.ceramint.2019.01.117
+
+- title: Effect of oxygen vacancies on the band edge properties of WO3 producing enhanced photocurrents
+  authors: S. S. Kalanur, I. H. Yoo, I. S. Cho, H. Seo
+  corresponding: false
+  journal: Electrochimica Acta
+  volume: '296'
+  pages: 517–527
+  year: 2019
+  doi: 10.1016/j.electacta.2018.11.061
+
+- title: Improving p-to-n transition and detection range of bimodal hydrogen-sensitive nanohybrids of hole-doped rGO and chemochromic Pd-decorated-MoO3 nanoflakes
+  authors: L. T. Duy, G. Lee, J. Kim, B. Ahn, I. S. Cho, H. K. Yu, H. Seo
+  corresponding: false
+  journal: Journal of Alloys and Compounds
+  volume: '774'
+  pages: 111–121
+  year: 2019
+  doi: 10.1016/j.jallcom.2018.09.351
+
+- title: ZrO2 Nanoparticle Embedded Low Silver Lead Free Solder Alloy for Modern Electronic Devices
+  authors: A. Sharma, H. Yu, I. S. Cho, H. Seo, B. Ahn
+  corresponding: false
+  journal: Electronic Materials Letters
+  volume: '15'
+  pages: 27–35
+  year: 2019
+  doi: 10.1007/s13391-018-0089-z
+
+- title: Rapid photocatalytic reduction of graphene oxide indirectly activated by the domino effect of ethanol oxidation on a titanium dioxide film
+  authors: L. T. Duy, S. S. Kalanur, I. S. Cho, H. Seo
+  corresponding: false
+  journal: Materials Chemistry and Physics
+  volume: '218'
+  pages: 289–295
+  year: 2018
+  doi: 10.1016/j.matchemphys.2018.07.029
+
+- title: Facile and controllable surface-functionalization of TiO2 nanotubes array for highly-efficient photoelectrochemical water-oxidation
+  authors: J. U. Kim, H. S. Han, J. Park, W. Park, J. H. Baek, J. M. Lee, H. S. Jung, I. S. Cho
+  corresponding: false
+  journal: Journal of Catalysis
+  volume: '365'
+  pages: 138–144
+  year: 2018
+  doi: 10.1016/j.jcat.2018.06.022
+
+- title: Boosting the solar water oxidation performance of a BiVO<sub>4</sub> photoanode by crystallographic orientation control
+  authors: H. S. Han, S. Shin, D. H. Kim, I. J. Park, J. S. Kim, P. S. Huang, J. K. Lee, I. S. Cho, X. Zheng
+  corresponding: false
+  journal: Energy & Environmental Science
+  volume: '11'
+  pages: 1299–1306
+  year: 2018
+  doi: 10.1039/c8ee00125a
+
+- title: Effects of Mg and Sr co-addition on the densification and biocompatible properties of calcium pyrophosphate
+  authors: D. W. Kim, J. S. An, I. S. Cho
+  corresponding: false
+  journal: Ceramics International
+  volume: '44'
+  pages: 9689–9695
+  year: 2018
+  doi: 10.1016/j.ceramint.2018.02.198
+
+- title: Photophysical properties and photoelectrochemical performances of sol-gel derived copper stannate (CuSnO3) amorphous semiconductor for solar water splitting application
+  authors: B. N. Kim, G. K. Seo, S. W. Hwang, H. Yu, B. Ahn, H. Seo, I. S. Cho
+  corresponding: false
+  journal: Ceramics International
+  volume: '44'
+  pages: 1843–1849
+  year: 2018
+  doi: 10.1016/j.ceramint.2017.10.119
+
+- title: 'Plasmon-enhanced ZnO nanorod/Au NPs/Cu2O structure solar cells: Effects and limitations'
+  authors: I. H. Yoo, S. S. Kalanur, K. Eom, B. Ahn, I. S. Cho, H. K. Yu, H. Jeon, H. Seo
+  corresponding: false
+  journal: Korean Journal of Chemical Engineering
+  volume: '34'
+  pages: 3200–3207
+  year: 2017
+  doi: 10.1007/s11814-017-0222-y
+
+- title: Position-selective metal oxide nano-structures using graphene catalyst for gas sensors
+  authors: A. Lee, J. Park, K. S. Choi, J. Lee, I. Yoo, I. S. Cho, B. Ahn, H. Seo, J. Y. Choi, H. K. Yu
+  corresponding: false
+  journal: Carbon
+  volume: '125'
+  pages: 221–226
+  year: 2017
+  doi: 10.1016/j.carbon.2017.09.065
+
+- title: Nanodome Structured BiVO<sub>4</sub>/GaO<i><sub>x</sub></i>N<sub>1−</sub><i><sub>x</sub></i> Photoanode for Solar Water Oxidation
+  authors: B. K. Kang, G. S. Han, J. H. Baek, D. G. Lee, Y. H. Song, S. B. Kwon, I. S. Cho, H. S. Jung, D. H. Yoon
+  corresponding: false
+  journal: Advanced Materials Interfaces
+  volume: '4'
+  pages: '1700323'
+  year: 2017
+  doi: 10.1002/admi.201700323
+
+- title: Optical properties and visible light-induced photocatalytic activity of bismuth sillenites (Bi12XO20, X = Si, Ge, Ti)
+  authors: T. H. Noh, S. W. Hwang, J. U. Kim, H. K. Yu, H. Seo, B. Ahn, D. W. Kim, I. S. Cho
+  corresponding: false
+  journal: Ceramics International
+  volume: '43'
+  pages: 12102–12108
+  year: 2017
+  doi: 10.1016/j.ceramint.2017.06.067
+
+- title: Three-Dimensional Hetero-Integration of Faceted GaN on Si Pillars for Efficient Light Energy Conversion Devices
+  authors: D. R. Kim, C. H. Lee, I. S. Cho, H. Jang, M. S. Jeon, X. Zheng
+  corresponding: false
+  journal: ACS Nano
+  volume: '11'
+  pages: 6853–6859
+  year: 2017
+  doi: 10.1021/acsnano.7b01967
+
+- title: Photochemical tuning of ultrathin TiO2/p-Si p-n junction properties via UV-induced H doping
+  authors: S. Y. Lee, J. Kim, B. Ahn, I. S. Cho, H. K. Yu, H. Seo
+  corresponding: false
+  journal: Electronic Materials Letters
+  volume: '13'
+  pages: 107–113
+  year: 2017
+  doi: 10.1007/s13391-017-6384-2
+
+- title: BiVO<sub>4</sub>/WO<sub>3</sub>/SnO<sub>2</sub> Double-Heterojunction Photoanode with Enhanced Charge Separation and Visible-Transparency for Bias-Free Solar Water-Splitting with a Perovskite Solar Cell
+  authors: J. H. Baek, B. J. Kim, G. S. Han, S. W. Hwang, D. R. Kim, I. S. Cho, H. S. Jung
+  corresponding: false
+  journal: ACS Applied Materials & Interfaces
+  volume: '9'
+  pages: 1479–1487
+  year: 2017
+  doi: 10.1021/acsami.6b12782
+
+- title: Facile one-pot synthesis of self-assembled quantum-rod TiO2 spheres with enhanced charge transport properties for dye-sensitized solar cells and solar water-splitting
+  authors: D. W. Kim, J. U. Kim, S. S. Shin, J. Y. Cho, I. S. Cho
+  corresponding: false
+  journal: Journal of Alloys and Compounds
+  volume: '697'
+  pages: 222–230
+  year: 2017
+  doi: 10.1016/j.jallcom.2016.12.112
+
+- title: Growth of ZnO thin film on graphene transferred Si (100) substrate
+  authors: A. Lee, G. Kim, S. J. Yoo, I. S. Cho, H. Seo, B. Ahn, H. K. Yu
+  corresponding: false
+  journal: Thin Solid Films
+  volume: '619'
+  pages: 68–72
+  year: 2016
+  doi: 10.1016/j.tsf.2016.10.032
+
+- title: One-Step Hydrothermal Deposition of Ni:FeOOH onto Photoanodes for Enhanced Water Oxidation
+  authors: L. Cai, J. Zhao, H. Li, J. Park, I. S. Cho, H. S. Han, X. Zheng
+  corresponding: false
+  journal: ACS Energy Letters
+  volume: '1'
+  pages: 624–632
+  year: 2016
+  doi: 10.1021/acsenergylett.6b00303
+
+- title: Wet-chemical preparation of barium magnesium orthophosphate, Ba<sub>2</sub> Mg(PO<sub>4</sub>)<sub>2</sub>:Eu<sup>2+</sup>, nanorod phosphor with enhanced optical and photoluminescence properties
+  authors: H. J. Song, C. W. Lee, S. W. Hwang, I. S. Cho
+  corresponding: false
+  journal: RSC Advances
+  volume: '6'
+  pages: 61378–61385
+  year: 2016
+  doi: 10.1039/c6ra11156d
+
+- title: Glass-frit size dependence of densification behavior and mechanical properties of zinc aluminum calcium borosilicate glass-ceramics
+  authors: I. S. Cho, D. W. Kim
+  corresponding: false
+  journal: Journal of Alloys and Compounds
+  volume: '686'
+  pages: 95–100
+  year: 2016
+  doi: 10.1016/j.jallcom.2016.06.008
+
+- title: Fine tuning of emission property of white light-emitting diodes by quantum-dot-coating on YAG:Ce nanophosphors
+  authors: D. S. Kong, M. J. Kim, H. J. Song, I. S. Cho, S. Jeong, H. Shin, S. Lee, H. S. Jung
+  corresponding: false
+  journal: Applied Surface Science
+  volume: '379'
+  pages: 467–473
+  year: 2016
+  doi: 10.1016/j.apsusc.2016.04.116
+
+- title: High-Performance Ultrathin BiVO<sub>4</sub> Photoanode on Textured Polydimethylsiloxane Substrates for Solar Water Splitting
+  authors: J. Zhao, Y. Guo, L. Cai, H. Li, K. X. Wang, I. S. Cho, C. H. Lee, S. Fan, X. Zheng
+  corresponding: false
+  journal: ACS Energy Letters
+  volume: '1'
+  pages: 68–75
+  year: 2016
+  doi: 10.1021/acsenergylett.6b00032
+
+- title: Epitaxial Anatase TiO<sub>2</sub>Nanorods Array with Reduced Interfacial Charge Recombination for Solar Water Splitting
+  authors: G. S. Han, S. Lee, E. S. Yu, S. P. Park, I. S. Cho, H. S. Jung
+  corresponding: false
+  journal: Journal of The Electrochemical Society
+  volume: '163'
+  pages: H469–H473
+  year: 2016
+  doi: 10.1149/2.0101607jes
+
+- title: Indium–Tin–Oxide Nanowire Array Based CdSe/CdS/TiO<sub>2</sub> One-Dimensional Heterojunction Photoelectrode for Enhanced Solar Hydrogen Production
+  authors: H. S. Han, G. S. Han, J. S. Kim, D. H. Kim, J. S. Hong, S. Caliskan, H. S. Jung, I. S. Cho, J. K. Lee
+  corresponding: false
+  journal: ACS Sustainable Chemistry & Engineering
+  volume: '4'
+  pages: 1161–1168
+  year: 2016
+  doi: 10.1021/acssuschemeng.5b01229
+
+- title: Enhancing Low-Bias Performance of Hematite Photoanodes for Solar Water Splitting by Simultaneous Reduction of Bulk, Interface, and Surface Recombination Pathways
+  authors: I. S. Cho, H. S. Han, M. Logar, J. Park, X. Zheng
+  corresponding: false
+  journal: Advanced Energy Materials
+  volume: '6'
+  pages: '1501840'
+  year: 2016
+  doi: 10.1002/aenm.201501840
+
+- title: Facile Preparation of TiO<sub>2</sub> Nanobranch/Nanoparticle Hybrid Architecture with Enhanced Light Harvesting Properties for Dye-Sensitized Solar Cells
+  authors: J. S. Kim, S. S. Shin, H. S. Han, S. Shin, J. H. Suk, K. Kang, K. S. Hong, I. S. Cho
+  corresponding: false
+  journal: Journal of Nanomaterials
+  volume: '2015'
+  pages: '139715'
+  year: 2015
+  doi: 10.1155/2015/139715
+
+- title: Reduced Graphene Oxide/Mesoporous TiO<sub>2</sub> Nanocomposite Based Perovskite Solar Cells
+  authors: G. S. Han, Y. H. Song, Y. U. Jin, J. W. Lee, N. G. Park, B. K. Kang, J. K. Lee, I. S. Cho, D. H. Yoon, H. S. Jung
+  corresponding: false
+  journal: ACS Applied Materials & Interfaces
+  volume: '7'
+  pages: 23521–23526
+  year: 2015
+  doi: 10.1021/acsami.5b06171
+
+- title: Enhanced Photocatalytic Activity of Ultrathin Ba<sub>5</sub>Nb<sub>4</sub>O<sub>15</sub> Two-Dimensional Nanosheets
+  authors: S. Park, H. J. Song, C. W. Lee, S. W. Hwang, I. S. Cho
+  corresponding: false
+  journal: ACS Applied Materials & Interfaces
+  volume: '7'
+  pages: 21860–21867
+  year: 2015
+  doi: 10.1021/acsami.5b06281
+
+- title: Facile synthesis and electroactivity of 3-D hierarchically superstructured cobalt orthophosphate for lithium-ion batteries
+  authors: C. Choi, S. D. Seo, H. W. Shim, M. A. Dar, I. S. Cho, D. W. Kim
+  corresponding: false
+  journal: Journal of Alloys and Compounds
+  volume: '652'
+  pages: 100–105
+  year: 2015
+  doi: 10.1016/j.jallcom.2015.08.203
+
+- title: Epitaxial 1D electron transport layers for high-performance perovskite solar cells
+  authors: G. S. Han, H. S. Chung, D. H. Kim, B. J. Kim, J. W. Lee, N. G. Park, I. S. Cho, J. K. Lee, S. Lee, H. S. Jung
+  corresponding: false
+  journal: Nanoscale
+  volume: '7'
+  pages: 15284–15290
+  year: 2015
+  doi: 10.1039/c5nr03476k
+
+- title: Highly Efficient Solar Water Splitting from Transferred TiO<sub>2</sub> Nanotube Arrays
+  authors: I. S. Cho, J. Choi, K. Zhang, S. J. Kim, M. J. Jeong, L. Cai, T. Park, X. Zheng, J. H. Park
+  corresponding: false
+  journal: Nano Letters
+  volume: '15'
+  pages: 5709–5715
+  year: 2015
+  doi: 10.1021/acs.nanolett.5b01406
+
+- title: Facile transfer fabrication of transparent, conductive and flexible In2O3:Sn (ITO) nanowire arrays electrode via selective wet-etching ZnO sacrificial layer
+  authors: G. Sang Han, S. Lee, Y. Un Jin, I. S. Cho, H. Suk Jung
+  corresponding: false
+  journal: Materials Letters
+  volume: '158'
+  pages: 304–308
+  year: 2015
+  doi: 10.1016/j.matlet.2015.05.171
+
+- title: A tree-like nanoporous WO<sub>3</sub> photoanode with enhanced charge transport efficiency for photoelectrochemical water oxidation
+  authors: S. Shin, H. S. Han, J. S. Kim, I. J. Park, M. H. Lee, K. S. Hong, I. S. Cho
+  corresponding: false
+  journal: Journal of Materials Chemistry A
+  volume: '3'
+  pages: 12920–12926
+  year: 2015
+  doi: 10.1039/c5ta00823a
+
+- title: Direct Low-Temperature Growth of Single-Crystalline Anatase TiO<sub>2</sub> Nanorod Arrays on Transparent Conducting Oxide Substrates for Use in PbS Quantum-Dot Solar Cells
+  authors: H. S. Chung, G. S. Han, S. Y. Park, H. W. Shin, T. K. Ahn, S. Jeong, I. S. Cho, H. S. Jung
+  corresponding: false
+  journal: ACS Applied Materials & Interfaces
+  volume: '7'
+  pages: 10324–10330
+  year: 2015
+  doi: 10.1021/acsami.5b00948
+
+- title: CdS-sensitized 1-D single-crystalline anatase TiO2 nanowire arrays for photoelectrochemical hydrogen production
+  authors: D. H. Kim, H. S. Han, I. S. Cho, W. M. Seong, I. J. Park, J. H. Park, S. Shin, G. D. Park, S. Park, S. Lee, K. S. Hong
+  corresponding: false
+  journal: International Journal of Hydrogen Energy
+  volume: '40'
+  pages: 863–869
+  year: 2015
+  doi: 10.1016/j.ijhydene.2014.09.174
+
+- title: Anionic Ligand Assisted Synthesis of 3-D Hollow TiO<sub>2</sub> Architecture with Enhanced Photoelectrochemical Performance
+  authors: S. S. Shin, D. W. Kim, J. H. Park, D. H. Kim, J. S. Kim, K. S. Hong, I. S. Cho
+  corresponding: false
+  journal: Langmuir
+  volume: '30'
+  pages: 15531–15539
+  year: 2014
+  doi: 10.1021/la503641n
+
+- title: 'Titanium incorporation into hematite photoelectrodes: theoretical considerations and experimental observations'
+  authors: C. X. Kronawitter, I. Zegkinoglou, S. H. Shen, P. Liao, I. S. Cho, O. Zandi, Y. S. Liu, K. Lashgari, G. Westin, J. H. Guo, F. J. Himpsel, E. A. Carter, X. L. Zheng, T. W. Hamann, B. E. Koel, S. S. Mao, L. Vayssieres
+  corresponding: false
+  journal: Energy & Environmental Science
+  volume: '7'
+  pages: 3100–3121
+  year: 2014
+  doi: 10.1039/c4ee01066c
+
+- title: Transparent-conducting-oxide nanowire arrays for efficient photoelectrochemical energy conversion
+  authors: S. Lee, S. Park, G. S. Han, D. H. Kim, J. H. Noh, I. S. Cho, H. S. Jung, K. S. Hong
+  corresponding: false
+  journal: Nanoscale
+  volume: '6'
+  pages: '8649'
+  year: 2014
+  doi: 10.1039/c4nr02298j
+
+- title: Sol-flame synthesis of cobalt-doped TiO<sub>2</sub> nanowires with enhanced electrocatalytic activity for oxygen evolution reaction
+  authors: L. Cai, I. S. Cho, M. Logar, A. Mehta, J. He, C. H. Lee, P. M. Rao, Y. Feng, J. Wilcox, F. B. Prinz, X. Zheng
+  corresponding: false
+  journal: Physical Chemistry Chemical Physics
+  volume: '16'
+  pages: 12299–12306
+  year: 2014
+  doi: 10.1039/c4cp01748j
+
+- title: Heterojunction Fe2O3-SnO2 Nanostructured Photoanode for Efficient Photoelectrochemical Water Splitting
+  authors: H. S. Han, S. Shin, J. H. Noh, I. S. Cho, K. S. Hong
+  corresponding: false
+  journal: JOM
+  volume: '66'
+  pages: 664–669
+  year: 2014
+  doi: 10.1007/s11837-014-0915-1
+
+- title: Simultaneously Efficient Light Absorption and Charge Separation in WO<sub>3</sub>/BiVO<sub>4</sub> Core/Shell Nanowire Photoanode for Photoelectrochemical Water Oxidation
+  authors: P. M. Rao, L. Cai, C. Liu, I. S. Cho, C. H. Lee, J. M. Weisse, P. Yang, X. Zheng
+  corresponding: false
+  journal: Nano Letters
+  volume: '14'
+  pages: 1099–1105
+  year: 2014
+  doi: 10.1021/nl500022z
+
+- title: Rapid and Controllable Flame Reduction of TiO<sub>2</sub> Nanowires for Enhanced Solar Water-Splitting
+  authors: I. S. Cho, M. Logar, C. H. Lee, L. Cai, F. B. Prinz, X. Zheng
+  corresponding: false
+  journal: Nano Letters
+  volume: '14'
+  pages: 24–31
+  year: 2014
+  doi: 10.1021/nl4026902
+
+- title: Growth of anatase and rutile TiO2@Sb:SnO2 heterostructures and their application in photoelectrochemical water splitting
+  authors: S. Park, C. W. Lee, I. S. Cho, S. Kim, J. H. Park, H. J. Kim, D. W. Kim, S. Lee, K. S. Hong
+  corresponding: false
+  journal: International Journal of Hydrogen Energy
+  volume: '39'
+  pages: 17508–17516
+  year: 2014
+  doi: 10.1016/j.ijhydene.2013.10.030
+
+- title: Nanostructured Ti-doped hematite (α-Fe2O3) photoanodes for efficient photoelectrochemical water oxidation
+  authors: M. H. Lee, J. H. Park, H. S. Han, H. J. Song, I. S. Cho, J. H. Noh, K. S. Hong
+  corresponding: false
+  journal: International Journal of Hydrogen Energy
+  volume: '39'
+  pages: 17501–17507
+  year: 2014
+  doi: 10.1016/j.ijhydene.2013.10.031
+
+- title: 'Peel-and-Stick: Mechanism Study for Efficient Fabrication of Flexible/Transparent Thin-film Electronics'
+  authors: C. H. Lee, J. H. Kim, C. Zou, I. S. Cho, J. M. Weisse, W. Nemeth, Q. Wang, A. C. T. van Duin, T. S. Kim, X. Zheng
+  corresponding: false
+  journal: Scientific Reports
+  volume: '3'
+  pages: '2917'
+  year: 2013
+  doi: 10.1038/srep02917
+
+- title: Morphological control of heterostructured nanowires synthesized by sol-flame method
+  authors: R. Luo, I. S. Cho, Y. Feng, L. Cai, P. M. Rao, X. Zheng
+  corresponding: false
+  journal: Nanoscale Research Letters
+  volume: '8'
+  pages: '347'
+  year: 2013
+  doi: 10.1186/1556-276x-8-347
+
+- title: Codoping titanium dioxide nanowires with tungsten and carbon for enhanced photoelectrochemical performance
+  authors: I. S. Cho, C. H. Lee, Y. Feng, M. Logar, P. M. Rao, L. Cai, D. R. Kim, R. Sinclair, X. Zheng
+  corresponding: false
+  journal: Nature Communications
+  volume: '4'
+  pages: '1723'
+  year: 2013
+  doi: 10.1038/ncomms2729
+
+- title: BaSnO<sub>3</sub> Perovskite Nanoparticles for High Efficiency Dye-Sensitized Solar Cells
+  authors: D. W. Kim, S. S. Shin, S. Lee, I. S. Cho, D. H. Kim, C. W. Lee, H. S. Jung, K. S. Hong
+  corresponding: false
+  journal: ChemSusChem
+  volume: '6'
+  pages: 449–454
+  year: 2013
+  doi: 10.1002/cssc.201200769
+
+- title: Reducing minimum flash ignition energy of Al microparticles by addition of WO3 nanoparticles
+  authors: Y. Ohkura, P. M. Rao, I. S. Cho, X. Zheng
+  corresponding: false
+  journal: Applied Physics Letters
+  volume: '102'
+  pages: 043108
+  year: 2013
+  doi: 10.1063/1.4790152
+
+- title: Improved Quantum Efficiency of Highly Efficient Perovskite BaSnO<sub>3</sub>-Based Dye-Sensitized Solar Cells
+  authors: S. S. Shin, J. S. Kim, J. H. Suk, K. D. Lee, D. W. Kim, J. H. Park, I. S. Cho, K. S. Hong, J. Y. Kim
+  corresponding: false
+  journal: ACS Nano
+  volume: '7'
+  pages: 1027–1035
+  year: 2013
+  doi: 10.1021/nn305341x
+
+- title: Controlled synthesis and Li-electroactivity of rutile TiO2 nanostructure with walnut-like morphology
+  authors: D. H. Kim, K. M. Min, K. S. Park, I. J. Park, I. S. Cho, W. M. Seong, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Dalton Transactions
+  volume: '42'
+  pages: '4278'
+  year: 2013
+  doi: 10.1039/c2dt32251j
+
+- title: 'RbBaPO<sub>4</sub>:Eu<sup>2+</sup>: a new alternative blue-emitting phosphor for UV-based white light-emitting diodes'
+  authors: H. J. Song, D. K. Yim, H. S. Roh, I. S. Cho, S. J. Kim, Y. H. Jin, H. W. Shim, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Journal of Materials Chemistry C
+  volume: '1'
+  pages: 500–505
+  year: 2013
+  doi: 10.1039/c2tc00162d
+
+- title: Flame synthesis of WO3 nanotubes and nanowires for efficient photoelectrochemical water-splitting
+  authors: P. M. Rao, I. S. Cho, X. Zheng
+  corresponding: false
+  journal: Proceedings of the Combustion Institute
+  volume: '34'
+  pages: 2187–2195
+  year: 2013
+  doi: 10.1016/j.proci.2012.06.122
+
+- title: Sol-flame synthesis of hybrid metal oxide nanowires
+  authors: Y. Feng, I. S. Cho, L. Cai, P. M. Rao, X. Zheng
+  corresponding: false
+  journal: Proceedings of the Combustion Institute
+  volume: '34'
+  pages: 2179–2186
+  year: 2013
+  doi: 10.1016/j.proci.2012.06.106
+
+- title: 'Sol-Flame Synthesis: A General Strategy To Decorate Nanowires with Metal Oxide/Noble Metal Nanoparticles'
+  authors: Y. Feng, I. S. Cho, P. M. Rao, L. Cai, X. Zheng
+  corresponding: false
+  journal: Nano Letters
+  volume: '13'
+  pages: 855–860
+  year: 2013
+  doi: 10.1021/nl300060b
+
+- title: 'Peel-and-Stick: Fabricating Thin Film Solar Cell on Universal Substrates'
+  authors: C. H. Lee, D. R. Kim, I. S. Cho, N. William, Q. Wang, X. Zheng
+  corresponding: false
+  journal: Scientific Reports
+  volume: '2'
+  pages: '1000'
+  year: 2012
+  doi: 10.1038/srep01000
+
+- title: 'Shrinking and Growing: Grain Boundary Density Reduction for Efficient Polysilicon Thin-Film Solar Cells'
+  authors: D. R. Kim, C. H. Lee, J. M. Weisse, I. S. Cho, X. Zheng
+  corresponding: false
+  journal: Nano Letters
+  volume: '12'
+  pages: 6485–6491
+  year: 2012
+  doi: 10.1021/nl3041492
+
+- title: Photophysical and photocatalytic water splitting performance of stibiotantalite type-structure compounds, SbMO4 (M = Nb, Ta)
+  authors: S. H. Kim, S. Park, C. W. Lee, B. S. Han, S. W. Seo, J. S. Kim, I. S. Cho, K. S. Hong
+  corresponding: false
+  journal: International Journal of Hydrogen Energy
+  volume: '37'
+  pages: 16895–16902
+  year: 2012
+  doi: 10.1016/j.ijhydene.2012.08.123
+
+- title: Luminescent properties of phosphor converted LED using an orange-emitting Rb2CaP2O7:Eu2+ phosphor
+  authors: H. J. Song, D. K. Yim, I. S. Cho, H. S. Roh, J. S. Kim, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Materials Research Bulletin
+  volume: '47'
+  pages: 4522–4526
+  year: 2012
+  doi: 10.1016/j.materresbull.2012.09.032
+
+- title: Simple synthesis and characterization of SrSnO3 nanoparticles with enhanced photocatalytic activity
+  authors: C. W. Lee, D. W. Kim, I. S. Cho, S. Park, S. S. Shin, S. W. Seo, K. S. Hong
+  corresponding: false
+  journal: International Journal of Hydrogen Energy
+  volume: '37'
+  pages: 10557–10563
+  year: 2012
+  doi: 10.1016/j.ijhydene.2012.04.063
+
+- title: Fabrication of TiO<sub>2</sub>/Tin-Doped Indium Oxide-Based Photoelectrode Coated with Overlayer Materials and Its Photoelectrochemical Behavior
+  authors: S. Park, S. Lee, D. Kim, C. W. Lee, I. S. Cho, K. S. Hong
+  corresponding: false
+  journal: Journal of Nanoscience and Nanotechnology
+  volume: '12'
+  pages: 1390–1394
+  year: 2012
+  doi: 10.1166/jnn.2012.4636
+
+- title: Surface Modified TiO<sub>2</sub> Nanostructure with 3D Urchin-Like Morphology for Dye-Sensitized Solar Cell Application
+  authors: S. S. Shin, D. W. Kim, S. Lee, I. S. Cho, D. H. Kim, J. H. Park, K. S. Hong
+  corresponding: false
+  journal: Journal of Nanoscience and Nanotechnology
+  volume: '12'
+  pages: 1305–1309
+  year: 2012
+  doi: 10.1166/jnn.2012.4635
+
+- title: Hydrothermal synthesis and electrochemical properties of FeNbO<sub>4</sub> nanospheres
+  authors: H. W. SHIM, I. S. Cho, K. S. HONG, A. H. LIM, D. W. KIM
+  corresponding: false
+  journal: Journal of the Ceramic Society of Japan
+  volume: '120'
+  pages: 82–85
+  year: 2012
+  doi: 10.2109/jcersj2.120.82
+
+- title: Facile hydrothermal synthesis of InVO4 microspheres and their visible-light photocatalytic activities
+  authors: T. H. Noh, D. W. Kim, S. W. Seo, I. S. Cho, D. H. Kim, H. S. Han, K. S. Hong
+  corresponding: false
+  journal: Materials Letters
+  volume: '72'
+  pages: 98–100
+  year: 2012
+  doi: 10.1016/j.matlet.2011.12.013
+
+- title: Synthesis and photovoltaic property of fine and uniform Zn<sub>2</sub> SnO<sub>4</sub> nanoparticles
+  authors: D. W. Kim, S. S. Shin, I. S. Cho, S. Lee, D. H. Kim, C. W. Lee, H. S. Jung, K. S. Hong
+  corresponding: false
+  journal: Nanoscale
+  volume: '4'
+  pages: 557–562
+  year: 2012
+  doi: 10.1039/c1nr11063b
+
+- title: Investigation of crystal/electronic structure effects on the photoluminescence properties in the BaO–SiO2:Eu2+ systems
+  authors: I. S. Cho, D. Kyun Yim, C. Hyun Kwak, J. Sul An, H. Suk Roh, K. Sun Hong
+  corresponding: false
+  journal: Journal of Luminescence
+  volume: '132'
+  pages: 375–380
+  year: 2012
+  doi: 10.1016/j.jlumin.2011.08.031
+
+- title: Photophysical and Photocatalytic Properties of Zn<sub>3</sub>M<sub>2</sub>O<sub>8</sub> (M = Nb , Ta )
+  authors: T. H. Noh, I. S. Cho, S. Lee, D. W. Kim, S. Park, S. W. Seo, C. W. Lee, K. S. Hong
+  corresponding: false
+  journal: Journal of the American Ceramic Society
+  volume: '95'
+  pages: 227–231
+  year: 2012
+  doi: 10.1111/j.1551-2916.2011.04759.x
+
+- title: Enhanced photoluminescence property of Dy3+ co-doped BaAl2O4:Eu2+ green phosphors
+  authors: H. S. Roh, I. S. Cho, J. S. An, C. M. Cho, T. H. Noh, D. K. Yim, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Ceramics International
+  volume: '38'
+  pages: 443–447
+  year: 2012
+  doi: 10.1016/j.ceramint.2011.07.025
+
+- title: Synthesis and Characteristics of Tb-Doped Y2SiO5 Nanophosphors and Luminescent Layer for Enhanced Photovoltaic Cell Performance
+  authors: D. K. Yim, I. S. Cho, S. Lee, C. H. Kwak, D. H. Kim, J. K. Lee, K. S. Hong
+  corresponding: false
+  journal: Journal of Nanoscience and Nanotechnology
+  volume: '11'
+  pages: 8748–8753
+  year: 2011
+  doi: 10.1166/jnn.2011.3490
+
+- title: Branched TiO<sub>2</sub> Nanorods for Photoelectrochemical Hydrogen Production
+  authors: I. S. Cho, Z. Chen, A. J. Forman, D. R. Kim, P. M. Rao, T. F. Jaramillo, X. Zheng
+  corresponding: false
+  journal: Nano Letters
+  volume: '11'
+  pages: 4978–4984
+  year: 2011
+  doi: 10.1021/nl2029392
+
+- title: Wolframite-type ZnWO<sub>4</sub> Nanorods as New Anodes for Li-Ion Batteries
+  authors: H. W. Shim, I. S. Cho, K. S. Hong, A. H. Lim, D. W. Kim
+  corresponding: false
+  journal: The Journal of Physical Chemistry C
+  volume: '115'
+  pages: 16228–16233
+  year: 2011
+  doi: 10.1021/jp204656v
+
+- title: Electronic band structures and photovoltaic properties of MWO4 (M=Zn, Mg, Ca, Sr) compounds
+  authors: D. W. Kim, I. S. Cho, S. S. Shin, S. Lee, T. H. Noh, D. H. Kim, H. S. Jung, K. S. Hong
+  corresponding: false
+  journal: Journal of Solid State Chemistry
+  volume: '184'
+  pages: 2103–2107
+  year: 2011
+  doi: 10.1016/j.jssc.2011.06.005
+
+- title: 'Hybrid Si Microwire and Planar Solar Cells: Passivation and Characterization'
+  authors: D. R. Kim, C. H. Lee, P. M. Rao, I. S. Cho, X. Zheng
+  corresponding: false
+  journal: Nano Letters
+  volume: '11'
+  pages: 2704–2708
+  year: 2011
+  doi: 10.1021/nl2009636
+
+- title: 'Preparation and photoluminescence properties of γ-KCaPO4: Eu2+ phosphors for near UV-based white LEDs'
+  authors: D. K. Yim, I. S. Cho, C. W. Lee, J. H. Noh, H. S. Roh, K. S. Hong
+  corresponding: false
+  journal: Optical Materials
+  volume: '33'
+  pages: 1036–1040
+  year: 2011
+  doi: 10.1016/j.optmat.2011.02.031
+
+- title: Electronic Band Structure, Optical Properties, and Photocatalytic Hydrogen Production of Barium Niobium Phosphate Compounds (BaO–Nb<sub>2</sub>O<sub>5</sub>–P<sub>2</sub>O<sub>5</sub>)
+  authors: I. S. Cho, D. W. Kim, D. H. Kim, S. S. Shin, T. H. Noh, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: European Journal of Inorganic Chemistry
+  volume: '2011'
+  pages: 2206–2210
+  year: 2011
+  doi: 10.1002/ejic.201001096
+
+- title: A novel blue-emitting NaSrPO4:Eu2+ phosphor for near UV based white light-emitting-diodes
+  authors: D. K. Yim, H. J. Song, I. S. Cho, J. S. Kim, K. S. Hong
+  corresponding: false
+  journal: Materials Letters
+  volume: '65'
+  pages: 1666–1668
+  year: 2011
+  doi: 10.1016/j.matlet.2011.03.033
+
+- title: Li electroactivity of iron (II) tungstate nanorods
+  authors: H. W. Shim, I. S. Cho, K. S. Hong, W. I. Cho, D. W. Kim
+  corresponding: false
+  journal: Nanotechnology
+  volume: '21'
+  pages: '465602'
+  year: 2010
+  doi: 10.1088/0957-4484/21/46/465602
+
+- title: Synthesis and photoactivity of hetero-nanostructured SrTiO3
+  authors: D. K. LEE, I. S. Cho, D. K. YIM, J. H. NOH, K. S. HONG, D. W. KIM
+  corresponding: false
+  journal: Journal of the Ceramic Society of Japan
+  volume: '118'
+  pages: 876–880
+  year: 2010
+  doi: 10.2109/jcersj2.118.876
+
+- title: Photophysical and Photocatalytic Properties of Ag<sub>2</sub>M<sub>2</sub>O<sub>7</sub> (M=Mo, W)
+  authors: D. W. Kim, I. S. Cho, S. Lee, S. T. Bae, S. S. Shin, G. S. Han, H. S. Jung, K. S. Hong
+  corresponding: false
+  journal: Journal of the American Ceramic Society
+  volume: '93'
+  pages: 3867–3872
+  year: 2010
+  doi: 10.1111/j.1551-2916.2010.03972.x
+
+- title: Synthesis of Heterogeneous Li4Ti5O12 Nanostructured Anodes with Long-Term Cycle Stability
+  authors: D. K. Lee, H. W. Shim, J. S. An, C. M. Cho, I. S. Cho, K. S. Hong, D. W. Kim
+  corresponding: false
+  journal: Nanoscale Research Letters
+  volume: '5'
+  pages: 1585–1589
+  year: 2010
+  doi: 10.1007/s11671-010-9680-4
+
+- title: Correlation of anatase particle size with photocatalytic properties
+  authors: S. Lee, I. S. Cho, J. H. Noh, K. S. Hong, G. S. Han, H. S. Jung, S. Jeong, C. Lee, H. Shin
+  corresponding: false
+  journal: physica status solidi (a)
+  volume: '207'
+  pages: 2288–2291
+  year: 2010
+  doi: 10.1002/pssa.200925504
+
+- title: Facile hydrothermal synthesis of porous TiO<sub>2</sub>nanowire electrodes with high-rate capability for Li ion batteries
+  authors: H. W. Shim, D. K. Lee, I. S. Cho, K. S. Hong, D. W. Kim
+  corresponding: false
+  journal: Nanotechnology
+  volume: '21'
+  pages: '255706'
+  year: 2010
+  doi: 10.1088/0957-4484/21/25/255706
+
+- title: Influence of nitrogen chemical states on photocatalytic activities of nitrogen-doped TiO2 nanoparticles under visible light
+  authors: S. Lee, I. S. Cho, D. K. Lee, D. W. Kim, T. H. Noh, C. H. Kwak, S. Park, K. S. Hong, J. K. Lee, H. S. Jung
+  corresponding: false
+  journal: 'Journal of Photochemistry and Photobiology A: Chemistry'
+  volume: '213'
+  pages: 129–135
+  year: 2010
+  doi: 10.1016/j.jphotochem.2010.05.011
+
+- title: 'Tailoring the Morphology and Structure of Nanosized Zn<sub>2</sub>SiO<sub>4</sub>: Mn<sup>2+</sup> Phosphors Using the Hydrothermal Method and Their Luminescence Properties'
+  authors: J. S. An, J. H. Noh, I. S. Cho, H. S. Roh, J. Y. Kim, H. S. Han, K. S. Hong
+  corresponding: false
+  journal: The Journal of Physical Chemistry C
+  volume: '114'
+  pages: 10330–10335
+  year: 2010
+  doi: 10.1021/jp911731s
+
+- title: Effects of crystal and electronic structures of ANb2O6 (A=Ca, Sr, Ba) metaniobate compounds on their photocatalytic H2 evolution from pure water
+  authors: I. S. Cho, S. T. Bae, D. H. Kim, K. S. Hong
+  corresponding: false
+  journal: International Journal of Hydrogen Energy
+  volume: '35'
+  pages: 12954–12960
+  year: 2010
+  doi: 10.1016/j.ijhydene.2010.04.057
+
+- title: Facile Hydrothermal Synthesis of SrNb<sub>2</sub>O<sub>6</sub>Nanotubes with Rhombic Cross Sections
+  authors: I. S. Cho, S. Lee, J. H. Noh, D. W. Kim, H. S. Jung, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Crystal Growth & Design
+  volume: '10'
+  pages: 2447–2450
+  year: 2010
+  doi: 10.1021/cg901348e
+
+- title: Synthesis and Characterization of Nano-Particulate BaTiO3 for Ceramic/Polymer Composite Capacitor
+  authors: D. K. Lee, D. W. Kim, I. S. Cho, S. Lee, J. Noh, K. S. Hong
+  corresponding: false
+  journal: Journal of Nanoscience and Nanotechnology
+  volume: '10'
+  pages: 1361–1366
+  year: 2010
+  doi: 10.1166/jnn.2010.1848
+
+- title: Preparation of N-Doped CaNb2O6 Nanoplates with Ellipsoid-Like Morphology and Their Photocatalytic Activities Under Visible-Light Irradiation
+  authors: I. S. Cho, D. W. Kim, T. H. Noh, S. Lee, D. K. Yim, K. S. Hong
+  corresponding: false
+  journal: Journal of Nanoscience and Nanotechnology
+  volume: '10'
+  pages: 1196–1202
+  year: 2010
+  doi: 10.1166/jnn.2010.1856
+
+- title: Hydrothermal Synthesis, Characterization and Photocatalytic Properties of Cu2PO4OH with Hierarchical Morphologies
+  authors: C. H. Kwak, I. S. Cho, S. Lee, J. S. An, K. S. Hong
+  corresponding: false
+  journal: Journal of Nanoscience and Nanotechnology
+  volume: '10'
+  pages: 1185–1190
+  year: 2010
+  doi: 10.1166/jnn.2010.1844
+
+- title: 'Al-Doped ZnO Thin Film: A New Transparent Conducting Layer for ZnO Nanowire-Based Dye-Sensitized Solar Cells'
+  authors: S. H. Lee, S. H. Han, H. S. Jung, H. Shin, J. Lee, J. H. Noh, S. Lee, I. S. Cho, J. K. Lee, J. Kim, H. Shin
+  corresponding: false
+  journal: The Journal of Physical Chemistry C
+  volume: '114'
+  pages: 7185–7189
+  year: 2010
+  doi: 10.1021/jp1008412
+
+- title: SrNb2O6 nanotubes with enhanced photocatalytic activity
+  authors: I. S. Cho, S. Lee, J. H. Noh, D. W. Kim, D. K. Lee, H. S. Jung, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Journal of Materials Chemistry
+  volume: '20'
+  pages: '3979'
+  year: 2010
+  doi: 10.1039/b926694a
+
+- title: Two-Step Sol−Gel Method-Based TiO<sub>2</sub> Nanoparticles with Uniform Morphology and Size for Efficient Photo-Energy Conversion Devices
+  authors: S. Lee, I. S. Cho, J. H. Lee, D. H. Kim, D. W. Kim, J. Y. Kim, H. Shin, J. K. Lee, H. S. Jung, N. G. Park, K. Kim, M. J. Ko, K. S. Hong
+  corresponding: false
+  journal: Chemistry of Materials
+  volume: '22'
+  pages: 1958–1965
+  year: 2010
+  doi: 10.1021/cm902842k
+
+- title: Low-Temperature Synthesis of Phase-Pure 0D–1D BaTiO<sub>3</sub> Nanostructures Using H<sub>2</sub>Ti<sub>3</sub>O<sub>7</sub> Templates
+  authors: D. K. Lee, I. S. Cho, S. Lee, D. H. Kim, H. W. Shim, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: European Journal of Inorganic Chemistry
+  volume: '2010'
+  pages: 1343–1347
+  year: 2010
+  doi: 10.1002/ejic.200901230
+
+- title: Enhancing the Densification of Nanocrystalline TiO<sub>2</sub> by Reduction in Spark Plasma Sintering
+  authors: J. H. Noh, H. S. Jung, I. S. Cho, J. S. An, C. M. Cho, H. S. Han, K. S. Hong
+  corresponding: false
+  journal: Journal of the American Ceramic Society
+  volume: '93'
+  pages: 993–997
+  year: 2010
+  doi: 10.1111/j.1551-2916.2009.03529.x
+
+- title: 'Simple Large-Scale Synthesis of Hydroxyapatite Nanoparticles: In Situ Observation of Crystallization Process'
+  authors: D. W. Kim, I. S. Cho, J. Y. Kim, H. L. Jang, G. S. Han, H. S. Ryu, H. Shin, H. S. Jung, H. Kim, K. S. Hong
+  corresponding: false
+  journal: Langmuir
+  volume: '26'
+  pages: 384–388
+  year: 2010
+  doi: 10.1021/la902157z
+
+- title: Effects of carbon content on the photocatalytic activity of C/BiVO4 composites under visible light irradiation
+  authors: D. K. Lee, I. S. Cho, S. Lee, S. T. Bae, J. H. Noh, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Materials Chemistry and Physics
+  volume: '119'
+  pages: 106–111
+  year: 2010
+  doi: 10.1016/j.matchemphys.2009.08.028
+
+- title: Synthesis, characterization and photocatalytic properties of CaNb2O6 with ellipsoid-like plate morphology
+  authors: I. S. Cho, D. W. Kim, C. M. Cho, J. S. An, H. S. Roh, K. S. Hong
+  corresponding: false
+  journal: Solid State Sciences
+  volume: '12'
+  pages: 982–988
+  year: 2010
+  doi: 10.1016/j.solidstatesciences.2009.06.010
+
+- title: Structure and dielectric properties of cubic Bi2(Zn1∕3Ta2∕3)2O7 thin films
+  authors: J. H. Noh, H. B. Hong, J. K. Lee, C. M. Cho, J. Y. Kim, S. Lee, I. S. Cho, H. S. Jung, K. S. Hong
+  corresponding: false
+  journal: Journal of Applied Physics
+  volume: '106'
+  pages: 084103
+  year: 2009
+  doi: 10.1063/1.3246807
+
+- title: Photoluminescence and electrical properties of epitaxial Al-doped ZnO transparent conducting thin films
+  authors: J. H. Noh, I. S. Cho, S. Lee, C. M. Cho, H. S. Han, J. S. An, C. H. Kwak, J. Y. Kim, H. S. Jung, J. K. Lee, K. S. Hong
+  corresponding: false
+  journal: physica status solidi (a)
+  volume: '206'
+  pages: 2133–2138
+  year: 2009
+  doi: 10.1002/pssa.200881790
+
+- title: Photophysical, Photoelectrochemical, and Photocatalytic Properties of Novel SnWO<sub>4</sub> Oxide Semiconductors with Narrow Band Gaps
+  authors: I. S. Cho, C. H. Kwak, D. W. Kim, S. Lee, K. S. Hong
+  corresponding: false
+  journal: The Journal of Physical Chemistry C
+  volume: '113'
+  pages: 10647–10653
+  year: 2009
+  doi: 10.1021/jp901557z
+
+- title: Indium−Tin−Oxide-Based Transparent Conducting Layers for Highly Efficient Photovoltaic Devices
+  authors: S. Lee, J. H. Noh, S. T. Bae, I. S. Cho, J. Y. Kim, H. Shin, J. K. Lee, H. S. Jung, K. S. Hong
+  corresponding: false
+  journal: The Journal of Physical Chemistry C
+  volume: '113'
+  pages: 7443–7447
+  year: 2009
+  doi: 10.1021/jp809011a
+
+- title: Preparation, Characterization, and Photocatalytic Properties of CaNb<sub>2</sub>O<sub>6</sub> Nanoparticles
+  authors: I. S. Cho, S. T. Bae, D. K. Yim, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Journal of the American Ceramic Society
+  volume: '92'
+  pages: 506–510
+  year: 2009
+  doi: 10.1111/j.1551-2916.2008.02894.x
+
+- title: Functional Multilayered Transparent Conducting Oxide Thin Films for Photovoltaic Devices
+  authors: J. H. Noh, S. Lee, J. Y. Kim, J. K. Lee, H. S. Han, C. M. Cho, I. S. Cho, H. S. Jung, K. S. Hong
+  corresponding: false
+  journal: The Journal of Physical Chemistry C
+  volume: '113'
+  pages: 1083–1087
+  year: 2009
+  doi: 10.1021/jp808279j
+
+- title: Sintering, microstructure and microwave dielectric properties of rare earth orthophosphates, RePO4 (Re=La, Ce, Nd, Sm, Tb, Dy, Y, Yb)
+  authors: I. S. Cho, G. K. Choi, J. S. An, J. R. Kim, K. S. Hong
+  corresponding: false
+  journal: Materials Research Bulletin
+  volume: '44'
+  pages: 173–178
+  year: 2009
+  doi: 10.1016/j.materresbull.2008.03.016
+
+- title: Investigation of microwave dielectric properties in the BaO–Nb2O5–P2O5 system
+  authors: I. S. Cho, J. S. Lee, S. T. Bae, J. R. Kim, K. S. Hong
+  corresponding: false
+  journal: Journal of Electroceramics
+  volume: '23'
+  pages: 154–158
+  year: 2009
+  doi: 10.1007/s10832-007-9346-5
+
+- title: Visible-Light-Induced Photocatalytic Activity in FeNbO<sub>4</sub> Nanoparticles
+  authors: I. S. Cho, S. Lee, J. H. Noh, G. K. Choi, H. S. Jung, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: The Journal of Physical Chemistry C
+  volume: '112'
+  pages: 18393–18398
+  year: 2008
+  doi: 10.1021/jp807006g
+
+- title: Low-Temperature Hydrothermal Synthesis of Pure BiFeO<sub>3</sub> Nanopowders Using Triethanolamine and Their Applications as Visible-Light Photocatalysts
+  authors: C. M. Cho, J. H. Noh, I. S. Cho, J. S. An, K. S. Hong, J. Y. Kim
+  corresponding: false
+  journal: Journal of the American Ceramic Society
+  volume: '91'
+  pages: 3753–3755
+  year: 2008
+  doi: 10.1111/j.1551-2916.2008.02689.x
+
+- title: Synthesis of Cu<sub>2</sub>PO<sub>4</sub>OH Hierarchical Superstructures with Photocatalytic Activity in Visible Light
+  authors: I. S. Cho, D. W. Kim, S. Lee, C. H. Kwak, S. T. Bae, J. H. Noh, S. H. Yoon, H. S. Jung, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Advanced Functional Materials
+  volume: '18'
+  pages: 2154–2162
+  year: 2008
+  doi: 10.1002/adfm.200800167
+
+- title: Effects of CuO and V<sub>2</sub>O<sub>5</sub> Addition on Sintering Behavior and Microwave Dielectric Properties of (1-x)Ca<sub>2</sub>P<sub>2</sub>O<sub>7-x</sub>TiO<sub>2</sub>
+  authors: I. S. Cho, S. G. Kang, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Key Engineering Materials
+  volume: 336-338
+  pages: 279–282
+  year: 2007
+  doi: 10.4028/www.scientific.net/kem.336-338.279
+
+- title: Sintering Behavior and Microwave Dielectric Properties of Tricalcium Phosphate Polymorphs
+  authors: I. S. Cho, H. S. Ryu, J. R. Kim, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Japanese Journal of Applied Physics
+  volume: '46'
+  pages: '2999'
+  year: 2007
+  doi: 10.1143/jjap.46.2999
+
+- title: Low temperature sintering and microwave dielectric properties of Ba3Ti5Nb6O28 with ZnO–B2O3 glass additions for LTCC applications
+  authors: J. R. Kim, D. W. Kim, I. S. Cho, B. S. Kim, J. S. An, K. S. Hong
+  corresponding: false
+  journal: Journal of the European Ceramic Society
+  volume: '27'
+  pages: 3075–3079
+  year: 2007
+  doi: 10.1016/j.jeurceramsoc.2006.11.036
+
+- title: Microwave dielectric properties and Far-infrared spectroscopic analysis of Ba5+nTinNb4O15+3n (0.3<n<1.2) ceramics
+  authors: I. S. Cho, J. R. Kim, D. W. Kim, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Journal of the European Ceramic Society
+  volume: '27'
+  pages: 3081–3086
+  year: 2007
+  doi: 10.1016/j.jeurceramsoc.2006.11.030
+
+- title: Phase transformation and microwave dielectric properties of BiPO4 ceramics
+  authors: I. S. Cho, J. R. Kim, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Journal of Electroceramics
+  volume: '16'
+  pages: 379–383
+  year: 2006
+  doi: 10.1007/s10832-006-9883-3
+
+- title: Mixture behavior and microwave dielectric properties of (1−x)Ca2P2O7–xTiO2
+  authors: I. S. Cho, S. K. kang, D. W. Kim, K. S. Hong
+  corresponding: false
+  journal: Journal of the European Ceramic Society
+  volume: '26'
+  pages: 2007–2010
+  year: 2006
+  doi: 10.1016/j.jeurceramsoc.2005.09.050
+
+- title: Low-temperature sintering and microwave dielectric properties of BaO·(Nd1−xBix)2O3·4TiO2 by the glass additions
+  authors: I. S. Cho, D. W. Kim, J. R. Kim, K. S. Hong
+  corresponding: false
+  journal: Ceramics International
+  volume: '30'
+  pages: 1181–1185
+  year: 2004
+  doi: 10.1016/j.ceramint.2003.12.035

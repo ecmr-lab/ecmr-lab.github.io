@@ -1,0 +1,5 @@
+{% macro pub(e) %}
+<p class="ti">{% if e.doi %}<a href="https://doi.org/{{ e.doi }}">{{ e.title|title }}</a>{% else %}{{ e.title|title }}{% endif %}</p>
+<p class="au">{{ e|authors }}</p>
+<p class="jo"><i>{{ e.journal }}</i>{% if e.volume %} {{ e.volume }}{% endif %}{% if e.pages %}, {{ e.pages }}{% endif %} ({{ e.year }})</p>
+{% endmacro %}

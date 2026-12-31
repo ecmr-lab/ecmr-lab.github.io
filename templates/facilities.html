@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block t %}Teaching & facilities | {% endblock %}
+{% block main %}<h1>Teaching and facilities</h1>
+<section class="group"><h2>Courses</h2><ul class="ppl al">{% for c in teaching.courses %}<li><div><b>{{ c.name }}</b><br><small>{{ c.level }}</small></div><div>{{ c.topics }}</div></li>{% endfor %}</ul></section>
+<section class="group"><h2>Equipment</h2><ul class="ppl al">{% for c in teaching.equipment %}<li><div><b>{{ c.name }}</b></div><div>{{ c.detail }}</div></li>{% endfor %}</ul></section>
+{% endblock %}

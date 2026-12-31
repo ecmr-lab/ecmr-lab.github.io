@@ -1,0 +1,15 @@
+<h1>{{ p.name }}, {{ p.degree }}</h1>
+<p>{{ p.title }}, {{ p.department }}<br>{{ p.department_line }}<br>{{ p.lab }} ({{ p.lab_short }})<br>{{ p.address }}<br><a href="mailto:{{ p.email }}">{{ p.email }}</a>, {{ p.phone }}<br><a href="{{ p.scholar }}">Google Scholar</a>, <a href="https://orcid.org/{{ p.orcid }}">ORCID {{ p.orcid }}</a></p>
+<h2>Research profile</h2><p>{{ p.summary }}</p>
+<p><b>{{ p.metrics.publications }} publications, {{ p.metrics.citations }} citations, h-index {{ p.metrics.h_index }}</b> ({{ p.metrics.as_of }})</p>
+{% macro rows(t, r) %}<h2>{{ t }}</h2>{% for a, b in r %}<p class="row"><b>{{ a }}</b> {{ b }}</p>{% endfor %}{% endmacro %}
+{{ rows('Academic appointments', p.appointments) }}
+{{ rows('Education', p.education) }}
+<h2>Research areas</h2><ul>{% for a in p.research_areas %}<li>{{ a }}</li>{% endfor %}</ul>
+{{ rows('Honors and awards', p.awards) }}
+<h2>Professional service</h2><p><b>Editorial boards:</b> {{ p.editorial_boards }}</p><p><b>Peer review:</b> {{ p.peer_review }}</p>
+<h2>Selected patents</h2><ul>{% for a in p.patents %}<li>{{ a }}</li>{% endfor %}</ul>
+<h2>Publications{% if cv_years|length < by_year|length %}, {{ p.cv_publications_from }}–{{ cv_years[0][0] }}{% endif %}</h2>
+<p>* Corresponding author</p>
+{% for y, g in cv_years %}<h3>{{ y }}</h3>{% for e in g %}<p class="ref">{{ e|authors }}. {{ e.title|title }}. <i>{{ e.journal }}</i>{% if e.volume %} {{ e.volume }}{% endif %}{% if e.pages %}, {{ e.pages }}{% endif %} ({{ e.year }}).{% if e.doi %} <a href="https://doi.org/{{ e.doi }}">doi:{{ e.doi }}</a>{% endif %}</p>
+{% endfor %}{% endfor %}

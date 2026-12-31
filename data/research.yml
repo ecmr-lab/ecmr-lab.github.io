@@ -1,0 +1,21 @@
+# 연구 주제. image에는 static/photos 폴더의 그림 파일명을 적습니다 (비워도 됩니다).
+- title: Waste to hydrogen and chemicals
+  title_ko: 폐기물의 에너지·화학물질 전환
+  text: Electrochemical and photoelectrochemical cells that turn biomass, plastic waste and wastewater into clean hydrogen and useful chemicals, driven by sunlight.
+  image: ""
+- title: End-of-life tires to advanced carbon
+  title_ko: 폐타이어 업사이클링
+  text: We recover and purify carbon black from scrap tires, raise its conductivity by flame treatment, and grow carbon nanotubes on it for conductive additives in lithium-ion batteries.
+  image: ""
+- title: Solution and flame synthesis
+  title_ko: 용액·화염 기반 나노소재 합성
+  text: Sol-gel, chemical bath and hydrothermal routes combined with rapid high-temperature flames, to control defects, morphology and porosity in materials for energy, catalysis and photothermal devices.
+  image: ""
+- title: Photothermal materials for solar desalination
+  title_ko: 계면 태양광 증발용 광열 소재
+  text: Absorbers that convert sunlight to heat right at the water surface to purify seawater and wastewater, including BiCuSO, red phosphorus, silicon and BiVO₄ composites.
+  image: ""
+- title: High-entropy electrocatalysts
+  title_ko: 고엔트로피 전기촉매
+  text: Multi-element catalysts for alkaline electrolysis, CO₂ reduction, and nitrate reduction, which turns nitrate in wastewater into ammonia.
+  image: ""

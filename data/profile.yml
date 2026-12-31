@@ -1,0 +1,80 @@
+# 교수님 정보 + 이력서(CV) 내용. 이 파일을 고치면 홈페이지와 CV(웹/PDF/Word)가 함께 바뀝니다.
+name: In Sun Cho
+degree: Ph.D.
+title: Professor
+department: Materials Science & Engineering
+department_line: Department of Energy Systems Research, Ajou University
+lab: Energy & Catalytic Materials Research Lab
+lab_short: ECMR Lab
+lab_ko: 에너지·촉매소재 연구실
+university: Ajou University
+address: 206 Worldcup-ro, Yeongtong-gu, Suwon 16499, Republic of Korea
+email: insuncho@ajou.ac.kr
+phone: +82-31-219-2468
+scholar: https://scholar.google.com/citations?user=PrgIU8cAAAAJ
+orcid: 0000-0001-5622-7712
+
+# 구글 스칼라 지표: 자동으로 가져올 수 없어 직접 고칩니다 (1년에 두세 번이면 충분합니다).
+metrics:
+  publications: "195"
+  citations: "11,674"
+  h_index: "58"
+  as_of: December 2026
+
+# CV에 넣을 논문의 시작 연도 (전체를 넣으려면 2004)
+cv_publications_from: 2022
+
+summary: >-
+  Functional nanomaterials and catalytic interfaces for sustainable energy conversion,
+  resource recovery and water purification, with an emphasis on scalable synthesis and
+  earth-abundant materials.
+
+appointments:
+  - [2023–present, "Professor, Ajou University"]
+  - [2025–2026, "Visiting Professor, Biomedical Engineering, Purdue University (Sep–Feb)"]
+  - [2018–2023, "Associate Professor, Ajou University"]
+  - [2020–2021, "Visiting Professor, Sungkyunkwan University & Stanford University"]
+  - [2014–2018, "Assistant Professor, Ajou University"]
+  - [2010–2014, "Postdoctoral Fellow, Mechanical Engineering, Stanford University (Advisor: Xiaolin Zheng)"]
+  - [2009–2010, "Postdoctoral Fellow, Research Institute of Advanced Materials, Seoul National University"]
+  - [2002–2004, "Research Assistant, Research Support Center, Seoul National University"]
+
+education:
+  - ["2009", "M.S./Ph.D., Materials Science and Engineering, Seoul National University (Advisor: Kug Sun Hong)"]
+  - ["2001", "B.S., Materials Science and Engineering, Korea University"]
+
+research_areas:
+  - Photoelectrochemical solar hydrogen production and selective oxidation
+  - Electrocatalysis for CO₂ reduction and nitrate-to-ammonia conversion
+  - "Waste-to-materials and waste-to-chemicals: biomass, plastics, tires and wastewater"
+  - Photothermal materials, interfacial solar steam generation and desalination
+  - Scalable solution and flame synthesis of functional nanomaterials
+  - Semiconductor interfaces and materials for photovoltaics and energy storage
+
+awards:
+  - [2023–2025, "Excellent Research Professor, Ajou University"]
+  - ["2022", "Top Research of the Year, Ajou University"]
+  - ["2018", "Minister of Science and ICT Award"]
+  - ["2018", "Ajou Publication Awards (Bronze-II prizes)"]
+  - ["2017", "Ajou Publication Awards (Bronze-I and II prizes)"]
+  - ["2016", "Ajou Publication Awards (Silver and Bronze-II prizes)"]
+  - ["2013", "Honorable Mention, Combustion Art Competition, 8th US National Combustion Meeting"]
+  - ["2010", "KOSEF (Korea Science and Engineering Foundation) Postdoctoral Fellowship"]
+  - ["2008", "SNU Lecture & Research Support Scholarship"]
+  - ["2006, 2007", "SNU Best Graduate Student Awards in Materials Research"]
+  - ["2003, 2004", "SNU Superior Academic Performance"]
+
+editorial_boards: Applied Chemical Engineering; Chemistry; Applied Sciences
+peer_review: >-
+  Nature Communications, Advanced Energy Materials, Advanced Materials, Chemical Engineering Journal,
+  Advanced Functional Materials, Journal of Materials Chemistry A, Applied Catalysis B,
+  Journal of the American Chemical Society, Nano Research, Nano Letters, ACS Applied Materials & Interfaces,
+  Chemosphere, Desalination, Ceramics International, Journal of the American Ceramic Society,
+  Journal of Power Sources, Small, Small Structures, Advanced Science
+
+patents:
+  - "Method of manufacturing metal oxide electrode, photocathode, and photoelectrochemical cell. KR 10-2796237 (10 Apr 2025)."
+  - "Solar evaporation device and water desalination device incorporating it. KR 10-2697833 (19 Aug 2024)."
+  # 등록번호 확인 후 아래 줄 맨 앞의 "# "를 지우고 번호를 넣으세요.
+  # - "High-entropy alloy catalyst, manufacturing method, and water splitting device. KR 10-XXXXXXX (23 May 2024)."
+  - "Copper phosphate photocatalyst material and composition. KR 10-2245749 (22 Apr 2021)."

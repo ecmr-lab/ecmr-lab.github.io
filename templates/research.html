@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block t %}Research | {% endblock %}
+{% block main %}<h1>Research</h1>
+<p class="lead">{{ p.summary }}</p>
+{% for r in research %}<section class="topic{% if r.image %} pic{% endif %}"><div><h2>{{ r.title }}</h2><p class="ko" lang="ko">{{ r.title_ko }}</p></div><div><p>{{ r.text }}</p>{% if r.image %}<img src="static/photos/{{ r.image }}" alt="{{ r.title }}" loading="lazy">{% endif %}</div></section>{% endfor %}
+{% endblock %}

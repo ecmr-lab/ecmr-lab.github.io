@@ -1,0 +1,22 @@
+courses:
+  - {name: Catalytic Materials, level: Undergraduate, topics: "Adsorption and active sites, catalyst characterization and deactivation, reforming and ammonia catalysts, electrocatalysis and photoelectrochemistry"}
+  - {name: Thermodynamics of Materials, level: Undergraduate and graduate, topics: "Laws of thermodynamics, phase diagrams, solutions, Gibbs free energy, Ellingham diagrams"}
+  - {name: Introduction to Nanomaterials, level: Undergraduate and graduate, topics: "Size effects, surface chemistry, synthesis, characterization, energy and catalysis applications"}
+  - {name: Ceramic Materials, level: Undergraduate, topics: ""}
+equipment:
+  - {name: Flame systems, detail: "McKenna and Bunsen burners, CH₄ or LPG"}
+  - {name: Scanning electron microscope, detail: "JEOL JSM-7100F with EDS"}
+  - {name: X-ray diffractometer, detail: "Ultima III; GI, XRR, RSM"}
+  - {name: UV-Vis-NIR spectrophotometer, detail: "Shimadzu UV-3600i Plus, 200–2600 nm"}
+  - {name: Atomic force microscope, detail: "Tapping, conductive AFM, Kelvin probe"}
+  - {name: Gas chromatography, detail: "Young In Chromas, two units; TCD, FID, PDD"}
+  - {name: BET analyzer, detail: "Micromeritics ASAP 2020 Plus"}
+  - {name: IPCE system, detail: "200–1050 nm"}
+  - {name: Hall measurement system, detail: "Bulk and thin-film samples"}
+  - {name: Contact angle analyzer, detail: "Theta Lite TL101"}
+  - {name: Rapid thermal annealing, detail: "Up to 1100 °C; N₂, O₂ or vacuum"}
+  - {name: Two-zone tube furnace, detail: "Up to 1200 °C"}
+  - {name: Furnaces, detail: "Up to 950 °C"}
+  - {name: Spin coater, detail: "Laurell WS-650Mz-23NPPB"}
+  - {name: Ball mills, detail: "LK Lab Korea, two units"}
+  - {name: Freeze dryer, detail: "Hyper-HC3055"}
